@@ -178,7 +178,7 @@ Ensuite, sur Essentiel et Visibilité, le site vit avec vous : maintenance techn
         highlight: "référencement",
         body: `Wix a progressé sur le SEO technique. Vous pouvez atteindre un bon niveau si vous structurez vos pages, rédigez des contenus utiles et suivez les recommandations de l'outil. Le mécanisme reste à votre charge : titres, maillage, vitesse, images, SEO local. Beaucoup de sites Wix restent invisibles faute de temps sur ces détails, pas faute de plateforme.
 
-Chez Kopio, le SEO de base est inclus dès Essentiel ; Visibilité renforce SEO avancé, GEO et SAGEO (utile si vous recevez en cabinet ou sur une zone précise). Découverte reste une vitrine d'une page, sans SEO de base. Je ne promets pas la première place Google en quinze jours : personne d'honnête ne le peut. Je livre une structure indexable, des balises propres et une base sur laquelle vos contenus peuvent travailler. Si vous voulez piloter le SEO vous-même semaine après semaine, Wix vous laisse ce contrôle. Si vous voulez que les fondations soient posées pour vous, Kopio le fait dans l'abonnement.`,
+Chez Kopio, le SEO de base est inclus dès Essentiel ; Visibilité renforce SEO avancé, GEO et SAGEO (utile si vous recevez en cabinet ou sur une zone précise). Découverte reste une vitrine d'une page, sans SEO de base. Je livre une structure indexable, des balises propres et une base sur laquelle vos contenus peuvent travailler. Si vous voulez piloter le SEO vous-même semaine après semaine, Wix vous laisse ce contrôle. Si vous voulez que les fondations soient posées pour vous, Kopio le fait dans l'abonnement.`,
       },
       {
         h2: "Quel budget comparer vraiment entre Wix et Kopio ?",
@@ -464,9 +464,9 @@ Je ne dénigre pas un site existant : beaucoup d'entrepreneuses ont une base uti
           "Souvent un éditeur nu, sans accompagnement, avec un modèle générique. Le coût réel inclut votre temps, et parfois un résultat peu structuré faute de cadrage de l'offre.",
       },
       {
-        question: "Les prix Kopio sont-ils TTC ?",
+        question: "Les prix Kopio incluent-ils la TVA ?",
         answer:
-          "Les prix affichés sont TTC indicatifs. Le détail est confirmé avant démarrage.",
+          "TVA non applicable (art. 293 B du CGI) : le prix affiché est le prix que vous payez. Le détail est confirmé avant démarrage.",
       },
       {
         question: "Y a-t-il des frais de mise en service ?",

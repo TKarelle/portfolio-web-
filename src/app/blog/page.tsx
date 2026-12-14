@@ -8,9 +8,9 @@ import { FutureVitrineCta } from "@/components/landing/FutureVitrineCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 const blogTitle =
-  "Blog SEO, GEO et SAGEO | Les clés pour attirer vos futurs clients | Kopio";
+  "Blog pour coachs : être trouvée sur Google et par l’IA | Kopio";
 const blogDescription =
-  "Conseils et stratégies pour améliorer la visibilité de votre site sur Google, dans les réponses IA et auprès de vos prospects.";
+  "Guides pratiques pour coachs et thérapeutes : être trouvée sur Google, citée par ChatGPT et rassurer les personnes qui découvrent votre site. Par Karelle, Kopio.";
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
@@ -33,11 +33,10 @@ export default function BlogPage() {
         ]}
         title={
           <>
-            Stratégies SEO, GEO et{" "}
-            <TitleEm>SAGEO</TitleEm> pour développer votre visibilité
+            Guides pour être <TitleEm>trouvée</TitleEm> sur Google et par l’IA
           </>
         }
-        description="Conseils et stratégies pour améliorer la visibilité de votre site sur Google, dans les réponses IA et auprès de vos prospects."
+        description={blogDescription}
         video="/image/sitewebvideo.mp4"
         videoPoster="/image/sophie.jpg"
         videoLabel="Aperçu du site Sophie Bluel, architecte d'intérieur"

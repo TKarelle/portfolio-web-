@@ -25,7 +25,7 @@ export const subscriptionMarketComparison = [
     label: "Travail sur les textes",
     offerA: "Non précisé",
     offerB: "Modifications de contenu",
-    brand: "Atelier rédaction + réécriture",
+    brand: "Aide aux textes et réécriture",
     offerC: "Relecture et amélioration",
   },
   {

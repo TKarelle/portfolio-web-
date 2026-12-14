@@ -4,7 +4,7 @@ import {
   BRAND_NAME,
   CALENDLY_URL,
   CONTACT_EMAIL,
-  FOUNDER_NAME,
+  FOUNDER_FULL_NAME,
   HAS_CALENDLY,
   SITE_URL,
 } from "@/data/site";
@@ -36,8 +36,16 @@ export default function MentionsLegalesPage() {
           <section>
             <h2 className="text-lg font-extrabold text-ink mb-2">Éditeur</h2>
             <p>
-              Le site {SITE_URL} est édité par {FOUNDER_NAME}, développeuse web
-              indépendante.
+              Le site {SITE_URL} est édité par {FOUNDER_FULL_NAME}, développeuse web
+              indépendante (micro-entreprise), basée à Toulouse et travaillant à
+              distance dans toute la France.
+            </p>
+            <p className="mt-2">SIRET : 887 580 520 00021</p>
+            <p className="mt-2">
+              TVA non applicable, art. 293 B du CGI.
+            </p>
+            <p className="mt-2">
+              Directrice de la publication : {FOUNDER_FULL_NAME}.
             </p>
             <p className="mt-2">
               Email :{" "}
@@ -86,7 +94,7 @@ export default function MentionsLegalesPage() {
               Données personnelles
             </h2>
             <p>
-              Responsable du traitement : {FOUNDER_NAME} ({CONTACT_EMAIL}),
+              Responsable du traitement : {FOUNDER_FULL_NAME} ({CONTACT_EMAIL}),
               pour le site {BRAND_NAME}.
             </p>
             <p className="mt-2">

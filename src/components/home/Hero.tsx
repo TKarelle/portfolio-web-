@@ -14,12 +14,8 @@ import {
   FOUNDER_PHOTO_ALT,
 } from "@/data/site";
 
-const HERO = {
-  lede: "Spécialisée dans la création de sites pour femmes coachs : une vitrine digne de votre bouche-à-oreille, qui rassure dès la première seconde et donne envie de vous écrire.",
-} as const;
-
 /**
- * Hero — titre sur 2 lignes (coupure après « expertise »).
+ * Hero — titre sur 2 lignes (coupure après « coachs, »).
  * SoftProof au-dessus du H1 · marquee maquettes en bas (comme création).
  */
 export function Hero() {
@@ -34,12 +30,10 @@ export function Hero() {
             <SoftProof />
 
             <SectionHead as="h1" size="xl" className="!max-w-none">
-              Faites de votre <TitleEm>expertise</TitleEm>
+              Des sites pour <TitleEm>coachs</TitleEm>,
               <br />
-              votre plus belle <TitleEm>vitrine</TitleEm>.
+              trouvés sur Google et par l’<TitleEm>IA</TitleEm>.
             </SectionHead>
-
-            <p className="hero-lede mx-auto m-0">{HERO.lede}</p>
 
             <Button href="/contact" size="lg" className="pl-2.5 sm:pl-3 pr-6 sm:pr-8">
               <Image

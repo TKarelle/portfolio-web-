@@ -8,7 +8,8 @@ import { ContactSection } from "@/components/home/ContactSection";
 import { ProfilePageJsonLd } from "@/components/seo/JsonLd";
 import { CTA } from "@/data/copy";
 import {
-  FOUNDER_NAME,
+  FOUNDER_FULL_NAME,
+  FOUNDER_LINKEDIN,
   FOUNDER_PHOTO,
   FOUNDER_PHOTO_ALT,
   FOUNDER_TAGLINE,
@@ -99,9 +100,18 @@ export default function AboutPage() {
                 trouvé, assez précis pour être cité.
               </p>
               <p>
-                Je suis {FOUNDER_NAME}. Derrière Kopio, il n&apos;y a pas une
+                Je suis {FOUNDER_FULL_NAME}. Derrière Kopio, il n&apos;y a pas une
                 équipe : il y a une interlocutrice, diplômée en développement
-                web, qui suit votre site dans la durée.
+                web, basée à Toulouse, qui suit votre site dans la durée.{" "}
+                <a
+                  href={FOUNDER_LINKEDIN}
+                  className="text-ink font-bold underline underline-offset-4 decoration-ink/25 hover:decoration-ink"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Mon parcours sur LinkedIn
+                </a>
+                .
               </p>
             </div>
           </div>

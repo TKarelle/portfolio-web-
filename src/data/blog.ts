@@ -40,6 +40,89 @@ function withCover(post: BlogPost): ResolvedBlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "bilan-de-competences-cpf-page-financement-2027",
+    title: "Bilan de compétences : ce que votre site doit dire du CPF en 2027",
+    metaTitle: "Bilan de compétences et CPF : votre page financement 2027",
+    excerpt: "Plafond, participation forfaitaire, Qualiopi, formulations interdites : six étapes pour publier une page financement juste, datée et sourcée sur votre site de coach en bilan de compétences.",
+    date: "2026-12-14",
+    updatedAt: "2026-12-14",
+    readTime: "9 min",
+    category: "Guide",
+    image: "/image/mockupsophie.png",
+    imageAlt: "Site de coach en bilan de compétences avec sa page financement, affiché sur ordinateur",
+    howTo: {
+      name: "Rédiger la page financement d’un site de coach en bilan de compétences, en six étapes",
+      description: "Vérifier sa situation, lister les financements réels, dater les montants, expliquer la réservation, retirer les formulations à risque, ajouter la confidentialité.",
+      steps: [
+        { name: "Vérifier votre situation", text: "Qualiopi, fiche Mon Compte Formation, numéro de déclaration d’activité : sans les deux premiers, la page ne présente pas le CPF comme un financement possible chez vous." },
+        { name: "Lister les financements réels", text: "CPF, employeur, autofinancement, paiement en plusieurs fois : uniquement ce que vous pratiquez, avec qui paie et ce que la personne doit faire." },
+        { name: "Dater et sourcer les montants", text: "Prix du bilan, plafond de 1 600 €, participation forfaitaire en vigueur : chacun avec une date de mise à jour et un lien vers service-public.fr." },
+        { name: "Expliquer la réservation en quatre lignes", text: "Consulter ses droits, ouvrir votre fiche, réserver en ligne, fixer le premier rendez-vous. Jamais de demande d’identifiants ni de relance téléphonique." },
+        { name: "Retirer les formulations à risque", text: "Pas de « 100 % gratuit », pas d’« agréé par l’État », pas de démarchage, pas de cadeau à l’inscription." },
+        { name: "Ajouter la confidentialité et une relecture", text: "Rappeler que les résultats appartiennent à la personne, et prévoir une relecture au 1er janvier." },
+      ],
+    },
+    faqs: [
+      {
+        question: "Peut-on écrire « bilan de compétences gratuit avec le CPF » ?",
+        answer:
+          "Non, c’est trompeur. Une participation forfaitaire fixée par l’État reste en général à la charge de la personne (150 € en 2026), sauf exceptions comme l’abondement de l’employeur. Écrivez plutôt « finançable par le CPF » en précisant ce qui peut rester à payer.",
+      },
+      {
+        question: "Faut-il être certifiée Qualiopi pour parler du CPF sur son site ?",
+        answer:
+          "Pour présenter le CPF comme un financement possible de votre bilan, oui : l’accès aux fonds publics ou mutualisés suppose la certification Qualiopi et une offre référencée sur Mon Compte Formation. Sans elle, présentez vos tarifs et les autres financements.",
+      },
+      {
+        question: "Le reste à charge du CPF change-t-il en 2027 ?",
+        answer:
+          "Peut-être. L’article 89 du projet de loi de finances pour 2027 prévoit de revoir la participation forfaitaire. Au 14 décembre 2026, le texte est en discussion et le décret est attendu. Affichez le montant en vigueur avec sa date.",
+      },
+      {
+        question: "Peut-on relancer une personne pour l’aider à utiliser son CPF ?",
+        answer:
+          "Non. La loi du 19 décembre 2022 interdit la prospection des titulaires du CPF par téléphone, SMS, courriel ou réseaux sociaux. La personne consulte ses droits et réserve elle-même sur moncompteformation.gouv.fr.",
+      },
+      {
+        question: "Que mettre sur une page financement de bilan de compétences ?",
+        answer:
+          "Votre prix, les financements que vous acceptez, le plafond CPF et la participation forfaitaire datés et sourcés, le chemin de réservation en quatre lignes, et une phrase sur la confidentialité des résultats.",
+      },
+    ],
+    content: [
+      "**Une personne tape « bilan de compétences CPF » dans Google, arrive sur votre site et cherche une seule chose : combien cela va lui coûter.** Si la réponse est floue, elle ferme la page. Si elle est trop belle, elle se méfie.",
+      "Les arnaques au CPF ont laissé des traces. Une coach sérieuse doit donc rassurer deux fois : sur son accompagnement, et sur la façon dont elle parle d’argent public.",
+      "Cet article a un objectif précis : qu’à la fin, vous ayez une **page financement prête à publier** sur votre site, juste, datée et sans formulation risquée. Il suit six étapes, dans l’ordre où je les fais avec mes clientes.",
+      "**En trois phrases.** Le CPF finance un bilan de compétences jusqu’à 1 600 €, avec une participation forfaitaire à la charge de la personne, sauf exceptions. Vous ne pouvez en parler que si votre bilan est référencé sur Mon Compte Formation, ce qui suppose la certification Qualiopi. Et certaines phrases courantes, comme « 100 % gratuit » ou « agréé par l’État », sont trompeuses ou interdites.",
+      "> Mot de Karelle : une page financement claire répond à la question que la personne hésite souvent à poser au premier rendez-vous. Les règles et sources ci-dessous sont vérifiées au 14 décembre 2026.",
+      "## Ce qui est sûr au 14 décembre 2026",
+      "Avant d’écrire une ligne, posez les faits. Voici ceux qui touchent directement votre page financement, avec leur source officielle.",
+      "| Règle | Ce qu’elle dit | Source |\n| --- | --- | --- |\n| **Plafond CPF** | Le CPF finance un bilan de compétences jusqu’à 1 600 € | [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F3087) |\n| **Participation forfaitaire** | 150 € en 2026, revue chaque 1er janvier ; elle ne s’applique pas en cas d’abondement de l’employeur | [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F3087) |\n| **Qualiopi** | Obligatoire pour accéder aux fonds publics ou mutualisés, dont le CPF | [France compétences](https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/) |\n| **Démarchage** | Interdit par téléphone, SMS, courriel ou réseaux sociaux auprès des titulaires du CPF | [Centre Inffo](https://www.centre-inffo.fr/site-droit-formation/actualites-droit/loi-de-lutte-contre-la-fraude-au-cpf), art. L6323-8-1 du Code du travail |\n| **Publicité** | Aucune mention ne doit induire en erreur, notamment sur le financement | [Code du travail, art. L6352-13](https://code.travail.gouv.fr/code-du-travail/l6352-13) |\n| **Numéro de déclaration** | S’il apparaît, il s’accompagne de « Cet enregistrement ne vaut pas agrément de l’État » | [DREETS](https://paca.dreets.gouv.fr/la-reglementation-relative-aux-organismes-de-formation-18833) |",
+      "Le reste de votre page découle de ce tableau. Gardez-le sous la main pendant les six étapes.",
+      "## Ce qui peut changer en 2027",
+      "Le projet de loi de finances pour 2027 prévoit, dans son article 89, de revoir la participation forfaitaire du CPF : une participation de base et une majoration pour les formations jugées non prioritaires. La presse spécialisée évoque un montant pouvant atteindre 350 €. Au 14 décembre 2026, le texte est en discussion, le décret qui fixera les montants est attendu et son application au bilan de compétences reste à préciser.",
+      "Concrètement : écrivez le montant en vigueur, la date de votre mise à jour et un lien vers la source officielle. Quand le décret paraîtra, vous changerez une ligne, pas toute la page.",
+      "## Les six étapes pour une page financement claire",
+      "Étape 1 : Vérifiez votre situation avant d’écrire. Trois questions décident de tout le reste. Votre structure est-elle certifiée Qualiopi ? Votre bilan a-t-il une fiche sur Mon Compte Formation ? Avez-vous un numéro de déclaration d’activité ? Si vous répondez non aux deux premières, votre page présente vos tarifs et les autres financements, et cite le CPF à titre d’information.",
+      "Étape 2 : Listez les financements que vous acceptez vraiment. CPF, prise en charge par l’employeur, autofinancement, paiement en plusieurs fois : écrivez uniquement ce que vous pratiquez déjà. Pour chacun, une ligne suffit : qui paie, ce que la personne doit faire, et le délai habituel. Une liste courte et vraie rassure plus qu’une liste longue et approximative.",
+      "Étape 3 : Écrivez les montants avec leur date et leur source. Le prix de votre bilan, le plafond de 1 600 € et la participation forfaitaire en vigueur, chacun avec la mention « mis à jour le… » et un lien vers service-public.fr. Si votre tarif dépasse le plafond, dites-le simplement et indiquez le reste à payer. La personne fait son calcul seule, sans avoir à vous appeler.",
+      "Étape 4 : Expliquez le chemin de réservation en quatre lignes. La personne consulte ses droits sur moncompteformation.gouv.fr. Elle ouvre votre fiche depuis le lien de votre site. Elle réserve en ligne. Vous convenez ensemble du premier rendez-vous. C’est elle qui agit sur son compte : ses identifiants, le montant de ses droits et son inscription restent entre ses mains, sans relance de votre part.",
+      "Étape 5 : Retirez les formulations à risque. C’est l’étape qui protège le plus votre réputation. Et c’est rapide. Le tableau ci-dessous reprend les phrases que je rencontre le plus souvent et ce que j’écris à la place.",
+      "| À éviter | Pourquoi | À écrire à la place |\n| --- | --- | --- |\n| « Bilan 100 % gratuit avec votre CPF » | Une participation forfaitaire reste due, sauf exceptions | « Finançable par le CPF. Une participation forfaitaire fixée par l’État peut rester à votre charge. » |\n| « Organisme agréé par l’État » | La déclaration d’activité n’est pas un agrément | « Enregistrée sous le numéro… Cet enregistrement ne vaut pas agrément de l’État. » |\n| « Je vous rappelle pour vérifier vos droits » | Le démarchage des titulaires du CPF est interdit | « Consultez vos droits sur moncompteformation.gouv.fr. » |\n| « Un cadeau offert pour toute inscription » | Les avantages en échange d’une inscription sont visés par la loi | Rien. La qualité de votre accompagnement suffit. |",
+      "Étape 6 : Ajoutez la confidentialité et une date de relecture. Les résultats du bilan appartiennent à la personne et ne sont pas transmis sans son accord, y compris quand l’employeur finance. Une phrase sur votre page financement le rappelle, parce que c’est souvent là que la crainte apparaît. Notez enfin dans votre agenda une relecture au 1er janvier et à chaque annonce officielle.",
+      "## Un bloc prêt à adapter",
+      "Voici un exemple de texte pour une coach certifiée Qualiopi et référencée sur Mon Compte Formation. Les éléments entre crochets sont à remplacer par les vôtres.",
+      "> **Financer votre bilan de compétences.** Mon bilan dure [durée] heures et coûte [prix] €. Il est finançable par votre CPF, dans la limite de 1 600 €. Une participation forfaitaire fixée par l’État peut rester à votre charge ([montant en vigueur] € au [date de mise à jour], [voir service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F3087)). Vous pouvez aussi faire financer votre bilan par votre employeur, ou le régler en [nombre] fois. Vous réservez vous-même depuis [ma fiche Mon Compte Formation](lien de votre fiche). Les résultats de votre bilan vous appartiennent : je ne les transmets à personne sans votre accord.",
+      "Un seul paragraphe. Il répond aux quatre questions que la personne se pose : combien, qui paie, comment réserver, que deviennent mes résultats.",
+      "## Votre page est prête si…",
+      "- elle dit clairement si votre bilan est finançable par le CPF chez vous, et pourquoi ;\n- chaque montant a une date et un lien vers sa source ;\n- chaque formulation sur le prix reprend celles du tableau de l’étape 5 ;\n- le chemin de réservation tient en quatre lignes, sans appel de votre part ;\n- la confidentialité des résultats est écrite noir sur blanc ;\n- une relecture est prévue au 1er janvier ;\n- la page est reliée depuis votre accueil et votre page sur le déroulé du bilan.",
+      "Si vous cochez les sept points, votre page est prête à être publiée. Elle répond aussi aux questions que posent Google et les IA, comme « comment financer un bilan de compétences avec le CPF ». Une réponse claire, datée et sourcée a toutes ses chances d’être reprise.",
+      "## À retenir",
+      "Une bonne page financement informe. Elle donne des faits datés, des sources, un chemin simple, et respecte le cadre fixé par la loi. C’est exactement ce qui rassure une personne qui hésite à s’engager pour 24 heures de bilan.",
+      "Pour voir comment cette page s’intègre dans un site complet, avec le déroulé en trois phases et la confidentialité, lisez [site internet pour coach en bilan de compétences](/site-web-pour/coach-bilan-de-competences). Et pour les preuves à afficher sans exposer vos clientes : [obtenir des avis clients quand on est coach](/blog/obtenir-avis-clients-coach).",
+    ],
+  },
   outilsGeoPost,
   {
     slug: "obtenir-avis-clients-coach",
@@ -85,12 +168,12 @@ export const blogPosts: BlogPost[] = [
         question:
           "Puis-je publier un témoignage client sans dévoiler l’identité de mon client ?",
         answer:
-          "Je ne peux pas vous donner d’autorisation juridique. Le protocole recommandé : accord explicite pour la publication (distinct de l’accord pour vous parler), et une anonymisation réelle. Remplacer le nom par un prénom ne suffit pas : un poste, une ville ou une situation singulière peuvent rendre une personne reconnaissable. Au moindre doute, renoncez : les autres preuves existent.",
+          "Le protocole recommandé : accord explicite pour la publication (distinct de l’accord pour vous parler), et une anonymisation réelle. Remplacer le nom par un prénom ne suffit pas : un poste, une ville ou une situation singulière peuvent rendre une personne reconnaissable. Au moindre doute, renoncez : les autres preuves existent.",
       },
       {
         question: "Mon code de déontologie m’interdit-il les témoignages ?",
         answer:
-          "Je ne peux pas trancher à votre place : chaque organisme a ses règles. Les codes ICF et EMCC insistent sur la confidentialité et sur des accords clairs avant toute divulgation. Vérifiez votre organisme avant de publier.",
+          "Chaque organisme a ses règles. Les codes ICF et EMCC insistent sur la confidentialité et sur des accords clairs avant toute divulgation. Vérifiez votre organisme avant de publier.",
       },
       {
         question:
@@ -129,7 +212,7 @@ export const blogPosts: BlogPost[] = [
       "### Votre cadre professionnel passe avant votre marketing",
       "Si vous êtes rattachée à un organisme professionnel, la confidentialité n’est pas une option de votre marque : c’est une exigence de votre métier.",
       "Le [code de déontologie de l’ICF (2025)](https://coachingfederation.org/credentialing/coaching-ethics/icf-code-of-ethics/) impose un niveau strict de confidentialité et des accords clairs sur ce qui peut être divulgué. L’[EMCC](https://www.emccfrance.org/) exige également confidentialité et consentement. Ce que ces textes confirment : la confidentialité est la règle. Ce qu’ils ne disent pas : que tout témoignage avec accord serait conforme partout. Chaque organisme a ses précisions. Vérifiez le vôtre.",
-      "> Mot de Karelle : je ne suis pas juriste. Cet article ne remplace ni votre code, ni un avis juridique. Il pose une méthode pour penser avant de publier.",
+      "> Mot de Karelle : votre code de déontologie passe avant toute stratégie de visibilité. Cette méthode vous aide à décider sereinement avant de publier.",
       "### Masquer le nom ne suffit pas à protéger votre client",
       "La [CNIL](https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles) distingue deux choses : la ==pseudonymisation== (remplacer le nom par un alias) et l’==anonymisation== (rendre l’identification impossible en pratique, de façon irréversible). Des données simplement pseudonymisées restent des données personnelles, car il est « toutefois bien souvent possible de retrouver l’identité » grâce à des données tierces.",
       "Traduit pour votre métier : « Marie, dirigeante, reconversion, Lyon » est une personne reconnaissable. Un poste rare, une ville, une situation singulière, une date précise : n’importe quel détail inhabituel peut suffire. Le prénom seul ne suffit pas. Ce qui réduit le risque, c’est l’absence d’éléments de contexte reconnaissables. L’accord de la personne autorise une publication dans un périmètre convenu. Il ne la rend pas anonyme.",
@@ -166,9 +249,9 @@ export const blogPosts: BlogPost[] = [
       "Ces preuves aident aussi les moteurs de recherche et les IA à comprendre votre expertise. Les critères de fiabilité (expérience, expertise, autorité, fiabilité) ne reposent pas uniquement sur des avis clients. Une page claire, c’est aussi ce que décrit [site web pour coach](/site-web-pour/coach).",
       "## Les erreurs à éviter",
       "- Inventer un témoignage. C’est trompeur, et cela détruit la confiance que vous voulez construire.\n- Présenter un cas composite comme réel. Signalez-le toujours.\n- Croire qu’un prénom suffit à anonymiser. Dans un milieu restreint, un détail suffit.\n- Solliciter en séance. Le rapport d’aide s’en trouve faussé.\n- Publier sans accord écrit. Même un compliment reçu par message privé n’est pas une autorisation de le publier.",
-      "## Les limites : ce que cet article ne remplace pas",
-      "Trois garde-fous, parce que l’honnêteté est ma signature :",
-      "1. **Je ne suis pas juriste.** Chaque profession et chaque organisme a ses règles : vérifiez le vôtre (ICF, EMCC, ordre, fédération) avant de publier quoi que ce soit.\n2. **Aucun faux témoignage, jamais.** Le [code de la consommation](https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/peut-faire-confiance-aux-avis-en-ligne) interdit de se présenter faussement comme un consommateur, de diffuser de faux avis, ou de modifier des avis pour promouvoir une prestation (jusqu’à deux ans d’emprisonnement et 300 000 € d’amende selon les cas). Un cas composite signalé comme tel n’est pas un avis client : c’est une illustration. Un chiffre agrégé n’est pas un témoignage.\n3. **La confidentialité n’est pas un secret professionnel légal uniforme.** Selon votre formation et votre statut, vous n’êtes pas toutes « tenues au secret » au sens juridique strict. C’est précisément pour cela qu’il faut vérifier votre cadre.",
+      "## Trois garde-fous avant de publier",
+      "Ces trois repères complètent le protocole :",
+      "1. **Votre cadre professionnel d’abord.** Chaque profession et chaque organisme a ses règles : vérifiez le vôtre (ICF, EMCC, ordre, fédération) avant de publier quoi que ce soit.\n2. **Aucun faux témoignage, jamais.** Le [code de la consommation](https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/peut-faire-confiance-aux-avis-en-ligne) interdit de se présenter faussement comme un consommateur, de diffuser de faux avis, ou de modifier des avis pour promouvoir une prestation (jusqu’à deux ans d’emprisonnement et 300 000 € d’amende selon les cas). Un cas composite signalé comme tel n’est pas un avis client : c’est une illustration. Un chiffre agrégé n’est pas un témoignage.\n3. **La confidentialité n’est pas un secret professionnel légal uniforme.** Selon votre formation et votre statut, vous n’êtes pas toutes « tenues au secret » au sens juridique strict. C’est précisément pour cela qu’il faut vérifier votre cadre.",
       "## À retenir",
       "Obtenir des avis clients quand on est coach ne consiste pas à choisir entre l’éthique et la visibilité. Cela consiste à distinguer ce qui se publie avec accord, ce qui se publie anonymisé, et ce qui se montre sans témoignage, puis à rendre lisible ce qui existe déjà.",
       "Votre inconfort à demander des avis n’est pas un défaut à corriger. C’est un signal de la nature de votre métier. Et la confidentialité, affichée comme telle, peut devenir l’un de vos meilleurs arguments.",
@@ -395,7 +478,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Dois-je demander des avis à mes clients ?",
         answer:
-          "Non. D’autres preuves existent sans engager personne : parcours, mentions externes, chiffres agrégés, cadre éthique. Chaque profession a ses règles : je ne suis pas juriste. Voir aussi [obtenir des avis clients quand on est coach](/blog/obtenir-avis-clients-coach).",
+          "Non. D’autres preuves existent sans engager personne : parcours, mentions externes, chiffres agrégés, cadre éthique. Chaque profession a ses règles. Voir aussi [obtenir des avis clients quand on est coach](/blog/obtenir-avis-clients-coach).",
       },
       {
         question: "Peut-on garantir une citation dans ChatGPT ?",

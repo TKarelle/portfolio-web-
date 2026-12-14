@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T11:38:52.006Z",
+  "generatedAt": "2026-12-14T15:23:33.100Z",
   "base": "https://www.kopio.eu",
   "axioms": [
     {
@@ -167,7 +167,7 @@
       "slug": "coach",
       "url": "https://www.kopio.eu/site-web-pour/coach",
       "keyword": "site internet pour coach",
-      "tldr": "Kopio crée des sites internet sur mesure pour les coachs professionnels qui veulent affirmer leur positionnement, présenter leurs accompagnements et faciliter la prise de rendez-vous. Chaque site reflète l’expertise, offre une expérience claire et intègre les fondamentaux du référencement naturel."
+      "tldr": "Un site internet pour coach présente en quelques secondes votre spécialité, le public que vous accompagnez, vos offres, votre parcours et la façon de réserver un premier échange. Il prolonge la crédibilité construite sur LinkedIn et répond aux questions que vos futurs clients posent à Google et aux IA."
     },
     {
       "type": "metier",
@@ -195,7 +195,7 @@
       "slug": "therapeute",
       "url": "https://www.kopio.eu/site-web-pour/therapeute",
       "keyword": "site web pour thérapeute",
-      "tldr": "Un site pour thérapeute pose votre cadre (public, approches, limites), sans promesse de résultat ni ton commercial."
+      "tldr": "Le site d’une thérapeute pose un cadre avant la première séance : pour qui vous recevez, votre approche, le déroulé, le tarif et la façon de vous joindre en toute discrétion. Il affiche votre titre exact et les mentions obligatoires, sans jamais promettre de résultat."
     },
     {
       "type": "metier",
@@ -252,6 +252,20 @@
       "url": "https://www.kopio.eu/site-web-pour/wedding-planner",
       "keyword": "site web pour wedding planner",
       "tldr": "Un site pour wedding planner fait sentir votre univers, clarifie vos formules et rend la prise de contact évidente."
+    },
+    {
+      "type": "metier",
+      "slug": "coach-bilan-de-competences",
+      "url": "https://www.kopio.eu/site-web-pour/coach-bilan-de-competences",
+      "keyword": "site internet pour coach en bilan de compétences",
+      "tldr": "Le site d’une coach en bilan de compétences répond à quatre questions avant le premier entretien : avec qui, comment se déroulent les 24 heures, comment les financer et ce que deviennent les résultats. Quand ces réponses sont visibles, la personne réserve en confiance."
+    },
+    {
+      "type": "metier",
+      "slug": "coach-prise-de-parole",
+      "url": "https://www.kopio.eu/site-web-pour/coach-prise-de-parole",
+      "keyword": "site internet pour coach en prise de parole",
+      "tldr": "Le site d’une coach en prise de parole montre votre présence avant de la décrire : une courte vidéo de vous en situation, une page par format (coaching individuel, atelier, conférence) et une demande simple pour les entreprises. Deux lectrices différentes y trouvent chacune leur chemin."
     },
     {
       "type": "besoin",
@@ -329,6 +343,13 @@
       "url": "https://www.kopio.eu/comparatif/linkedin-ou-site-web",
       "keyword": "LinkedIn ou site web",
       "tldr": "LinkedIn fait connaître votre voix. Votre site aide à comprendre pourquoi vous contacter. La question n'est pas de choisir : c'est de faire travailler les deux ensemble."
+    },
+    {
+      "type": "blog",
+      "slug": "bilan-de-competences-cpf-page-financement-2027",
+      "url": "https://www.kopio.eu/blog/bilan-de-competences-cpf-page-financement-2027",
+      "title": "Bilan de compétences : ce que votre site doit dire du CPF en 2027",
+      "tldr": "Plafond, participation forfaitaire, Qualiopi, formulations interdites : six étapes pour publier une page financement juste, datée et sourcée sur votre site de coach en bilan de compétences."
     },
     {
       "type": "blog",

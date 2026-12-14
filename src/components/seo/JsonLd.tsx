@@ -10,6 +10,7 @@ import {
   BRAND_LOGO_IMAGE,
   BRAND_NAME,
   CONTACT_EMAIL,
+  FOUNDER_FULL_NAME,
   FOUNDER_NAME,
   FOUNDER_PHOTO,
   FOUNDER_ROLE,
@@ -118,7 +119,9 @@ export function OrganizationJsonLd() {
           {
             "@type": "Person",
             "@id": `${base}/#person`,
-            name: FOUNDER_NAME,
+            name: FOUNDER_FULL_NAME,
+            givenName: FOUNDER_NAME,
+            familyName: "Table",
             jobTitle: FOUNDER_ROLE,
             description: FOUNDER_TAGLINE,
             image: `${base}${FOUNDER_PHOTO}`,
@@ -298,12 +301,7 @@ function videoObjectLd(video: SiteVideo, pagePath: string, base: string) {
     inLanguage: "fr-FR",
     isFamilyFriendly: true,
     transcript: video.description,
-    publisher: {
-      "@type": "Organization",
-      "@id": `${base}/#organization`,
-      name: BRAND_NAME,
-      url: base,
-    },
+    publisher: { "@id": `${base}/#organization` },
   };
 }
 

@@ -129,7 +129,7 @@ export function Footer() {
             </Link>
           </p>
           <p className="text-white/25 text-xs font-medium">
-            Prix TTC indicatifs
+            TVA non applicable, art. 293 B du CGI
           </p>
         </div>
       </div>

@@ -33,7 +33,7 @@ export function MockupMarquee({ items, className }: MockupMarqueeProps) {
       <div className="flex w-max animate-marquee motion-reduce:animate-none gap-4 sm:gap-5 md:gap-6 py-2">
         {loop.map((item, i) => (
           <div
-            key={`${item.src}-${i}`}
+            key={`mockup-${i}`}
             className="relative shrink-0 w-[260px] sm:w-[340px] md:w-[420px] aspect-[16/10] rounded-[var(--rounded-large)] overflow-hidden bg-white shadow-[0_12px_40px_rgba(17,17,17,0.08)] ring-1 ring-ink/8"
           >
             <Image

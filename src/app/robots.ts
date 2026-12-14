@@ -5,7 +5,8 @@ import { getBaseUrl } from "@/lib/seo";
 const DISALLOW_WASTE = ["/api/"];
 
 /**
- * Triade Sem.3 : host = SITE_URL canonique, sitemaps alignés, bots IA Allow.
+ * Triade Sem.3 : host = SITE_URL canonique, sitemaps alignés.
+ * Robots IA : recherche autorisée (citations), entraînement refusé.
  * Manifeste GEO : /llms.txt et /llms-full.txt (fichiers public/, pas listés ici —
  * les crawlers les découvrent via convention + headers Link).
  */
@@ -19,30 +20,31 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: DISALLOW_WASTE,
       },
+      /** Robots de recherche IA : autorisés (citations dans les réponses). */
       {
-        userAgent: "GPTBot",
+        userAgent: [
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "PerplexityBot",
+          "Perplexity-User",
+          "bingbot",
+        ],
         allow: "/",
         disallow: DISALLOW_WASTE,
       },
+      /** Robots d'entraînement IA : refusés (choix de Karelle, 14/12/2026). */
       {
-        userAgent: "PerplexityBot",
-        allow: "/",
-        disallow: DISALLOW_WASTE,
-      },
-      {
-        userAgent: "ClaudeBot",
-        allow: "/",
-        disallow: DISALLOW_WASTE,
-      },
-      {
-        userAgent: "Google-Extended",
-        allow: "/",
-        disallow: DISALLOW_WASTE,
-      },
-      {
-        userAgent: "bingbot",
-        allow: "/",
-        disallow: DISALLOW_WASTE,
+        userAgent: [
+          "GPTBot",
+          "ClaudeBot",
+          "Google-Extended",
+          "Applebot-Extended",
+          "CCBot",
+          "meta-externalagent",
+        ],
+        disallow: "/",
       },
     ],
     sitemap: [

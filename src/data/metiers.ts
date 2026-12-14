@@ -93,15 +93,15 @@ export const metiers: MetierPage[] = [
   keyword: "site internet pour coach",
   metier: "coach",
   metierPlural: "coachs",
-  title: "Site internet pour coach : valorisez votre expertise",
+  title: "Site internet pour coach : valorisez votre expertise | Kopio",
   metaDescription:
    "Création de site internet pour coach professionnel : valorisez votre expertise, présentez vos offres et prolongez votre visibilité LinkedIn avec Kopio.",
-  updatedAt: "2026-10-26",
+  updatedAt: "2026-12-14",
   h1: "Création de site internet pour coach : valorisez votre expertise",
   h1Highlight: "valorisez votre expertise",
   factChips: ["Création de site", "Positionnement", "Visibilité"],
   tldr:
-   "Kopio crée des sites internet sur mesure pour les coachs professionnels qui veulent affirmer leur positionnement, présenter leurs accompagnements et faciliter la prise de rendez-vous. Chaque site reflète l’expertise, offre une expérience claire et intègre les fondamentaux du référencement naturel.",
+   "Un site internet pour coach présente en quelques secondes votre spécialité, le public que vous accompagnez, vos offres, votre parcours et la façon de réserver un premier échange. Il prolonge la crédibilité construite sur LinkedIn et répond aux questions que vos futurs clients posent à Google et aux IA.",
   intro:
    "Votre expertise est visible sur LinkedIn. Votre site internet doit être à la hauteur. Vous partagez vos idées, développez votre réseau et construisez votre crédibilité. Mais lorsqu’une personne découvre votre profil et souhaite travailler avec vous, comprend-elle votre méthode, vos offres et le prochain pas ?",
   douleur:
@@ -115,7 +115,7 @@ export const metiers: MetierPage[] = [
    },
    {
     t: "Renforcer votre crédibilité",
-    d: "Avant de réserver, vos prospects cherchent à comprendre qui vous êtes et comment vous travaillez. Un site soigné présente expérience, approche, références pertinentes et témoignages authentiques lorsque vous en disposez.",
+    d: "Avant de réserver, vos futurs clients cherchent à comprendre qui vous êtes et comment vous travaillez. Un site soigné présente expérience, approche, références pertinentes et témoignages authentiques lorsque vous en disposez.",
    },
    {
     t: "Présenter clairement vos offres",
@@ -135,7 +135,7 @@ export const metiers: MetierPage[] = [
     h2: "Que comprend la création d’un site web pour coach avec Kopio ?",
     body: `Un site professionnel pour coach doit faire comprendre rapidement votre activité, votre spécialité, vos accompagnements et la manière de vous contacter.
 
-Chez Kopio, les formules peuvent comprendre la création d’un site jusqu’à cinq pages, un atelier de rédaction, un système de réservation et la prise en charge des modifications courantes, selon les prestations de votre offre. [Découvrir les formules Kopio](/tarifs).
+Chez Kopio, les formules peuvent comprendre la création d’un site jusqu’à cinq pages, un système de réservation et la prise en charge des modifications courantes, selon les prestations de votre offre. [Découvrir les formules Kopio](/tarifs).
 
 ### Une page d’accueil qui affirme votre positionnement
 
@@ -163,7 +163,7 @@ Titres descriptifs, contenus organisés, navigation cohérente et adaptation mob
    },
    {
     h2: "Votre site internet et LinkedIn : une présence professionnelle cohérente",
-    body: `LinkedIn et votre site remplissent des rôles complémentaires. LinkedIn vous permet de partager votre expertise et de créer des relations. Votre site structure cette expertise et présente vos accompagnements dans leur ensemble.
+    body: `LinkedIn et votre site remplissent des rôles complémentaires. LinkedIn sert à partager votre expertise et à créer des relations. Votre site structure cette expertise et présente vos accompagnements dans leur ensemble.
 
 Imaginez le parcours. Une personne lit l’une de vos publications. Votre réflexion l’intéresse. Elle consulte votre profil et souhaite en savoir davantage. Sur votre site, elle trouve une présentation claire de votre méthode, découvre l’accompagnement qui correspond à sa situation, et peut réserver un échange.
 
@@ -173,7 +173,7 @@ Ce parcours fonctionne d’autant mieux que votre communication reste cohérente
 
 Votre site reprend les éléments essentiels de votre identité : votre spécialité, votre manière de communiquer et votre univers visuel.
 
-### Des contenus organisés selon les besoins de vos prospects
+### Des contenus organisés selon les besoins de vos futurs clients
 
 Vos publications LinkedIn peuvent nourrir la réflexion sur vos pages, sans être simplement copiées. Le site organise ces informations pour répondre aux questions de celles qui envisagent un accompagnement.
 
@@ -183,7 +183,7 @@ Vous orientez vos contacts vers une page précise : méthode, détail d’une of
    },
    {
     h2: "Un site sur mesure pour coach de vie, coach professionnel et coach en entreprise",
-    body: `Chaque activité de coaching a ses spécificités. Un site efficace reflète votre domaine d’intervention, votre public et les situations dans lesquelles vous accompagnez.
+    body: `Chaque activité de coaching a ses spécificités. Un site utile reflète votre domaine d’intervention, votre public et les situations dans lesquelles vous accompagnez.
 
 ### Site internet pour coach professionnel
 
@@ -195,7 +195,11 @@ Les décideurs recherchent une présentation précise de l’expertise, du conte
 
 ### Site internet pour coach en reconversion professionnelle
 
-Le site explique les étapes de votre accompagnement, les situations concernées et votre approche pour aider à clarifier un projet.
+Le site explique les étapes de votre accompagnement, les situations concernées et votre approche pour aider à clarifier un projet. Si vous proposez le bilan de compétences, une page dédiée détaille le déroulé en 3 phases, le financement CPF et la confidentialité des résultats : voir [site internet pour coach en bilan de compétences](/site-web-pour/coach-bilan-de-competences).
+
+### Site internet pour coach en prise de parole
+
+Votre présence se montre plus qu’elle ne se décrit : une courte vidéo de vous en situation et une page par format (coaching individuel, atelier, conférence) font la différence. Voir [site internet pour coach en prise de parole](/site-web-pour/coach-prise-de-parole).
 
 ### Site internet pour coach de vie
 
@@ -229,29 +233,29 @@ Prestations, tarifs, réservation, déroulement : des réponses claires rendent 
 
 ### Une visibilité qui se construit dans la durée
 
-Le référencement naturel n’offre pas de position garantie. Il dépend de la concurrence, de la qualité des contenus, de la crédibilité du site et de son évolution. Kopio intègre les fondamentaux SEO dès la conception, pour partir sur une base structurée.`,
+Le référencement naturel se construit dans la durée. Il dépend de la concurrence, de la qualité des contenus, de la crédibilité du site et de son évolution. Kopio intègre les fondamentaux SEO dès la conception, pour partir sur une base structurée.`,
    },
    {
-    h2: "Pourquoi choisir Kopio pour créer votre site de coaching ?",
-    body: `### Parce que votre expertise passe avant le design
+    h2: "Quelles preuves afficher quand le titre de coach n’est pas réglementé ?",
+    body: `En France, le mot « coach » n’est pas un titre protégé : toute personne peut l’employer. Votre site doit donc montrer ce qui vous distingue, avec des éléments que la lectrice peut vérifier. C’est souvent ce qui fait la différence entre deux coachs au positionnement proche.
 
-Je commence par comprendre votre activité et votre positionnement. Le site met en valeur ce que vous faites réellement, sans vous faire entrer dans une présentation impersonnelle.
+### Votre formation, précise et datée
 
-### Parce que vous n’avez pas à tout rédiger seule
+Le nom de la formation, l’organisme et l’année. Si votre certification est inscrite au Répertoire national des certifications professionnelles, le lien vers sa fiche sur le site de France compétences apporte une preuve publique.
 
-L’atelier de rédaction aide à structurer les informations importantes et à transformer vos idées en contenus adaptés à votre site.
+### Votre cadre de pratique
 
-### Parce que votre communication existante a de la valeur
+Accréditation par une fédération de coaching, supervision régulière, code de déontologie que vous suivez : ces éléments rassurent, à condition d’être réels et à jour.
 
-Votre présence LinkedIn, votre parcours et vos contenus professionnels servent de point de départ pour un site cohérent avec votre image.
+### Des témoignages authentiques
 
-### Parce que votre site doit rester simple à faire évoluer
+Quelques retours de clientes, avec leur accord, valent mieux qu’une longue liste anonyme. Sans témoignage pour l’instant, le site s’appuie sur votre méthode et votre parcours, sans rien inventer.
 
-Les modifications courantes prévues par votre formule sont prises en charge, pour que votre présence suive l’évolution de votre activité. [Découvrir les formules Kopio](/tarifs).
+### Les mentions obligatoires
 
-### Parce que vous échangez directement avec la personne qui crée votre site
+Si vous accompagnez des particuliers, vous devez proposer un médiateur de la consommation et afficher ses coordonnées de manière visible sur votre site, selon [service-public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F33338).
 
-Chez Kopio, j’accompagne de façon personnalisée, avec une communication claire et une compréhension réelle de votre activité. Vous restez concentrée sur votre métier. Je m’occupe de donner à votre expertise une présence web professionnelle.`,
+Je rassemble ces preuves avec vous pendant la création du site, puis je les place là où la lectrice les cherche : page À propos, pages d’offres et pied de page. [Découvrir les formules Kopio](/tarifs).`,
    },
   ],
   includedTitle: "Ce qui est inclus dans un site Kopio pour coach",
@@ -305,11 +309,11 @@ Chez Kopio, j’accompagne de façon personnalisée, avec une communication clai
   processSteps: [
    {
     title: "Comprendre votre activité et vos objectifs",
-    body: "Nous échangeons sur votre parcours, vos offres, votre clientèle et votre communication actuelle. Nous identifions ce qui rend votre accompagnement singulier et les informations que vos futurs clients doivent comprendre.",
+    body: "Vous me parlez de votre parcours, de vos offres, de votre clientèle et de votre communication actuelle. Je repère avec vous ce qui rend votre accompagnement singulier et les informations que vos futurs clients doivent comprendre.",
    },
    {
-    title: "Clarifier votre message avec l’atelier de rédaction",
-    body: "Publications LinkedIn, présentations, supports commerciaux : ces contenus constituent une base. L’atelier organise vos idées, clarifie votre positionnement et prépare les textes essentiels du site.",
+    title: "Clarifier votre message",
+    body: "Publications LinkedIn, présentations, supports existants : ces contenus servent de base. Je vous aide à organiser vos idées, à clarifier votre positionnement et à mettre votre expertise en mots clairs.",
    },
    {
     title: "Concevoir un site cohérent avec votre image",
@@ -332,8 +336,13 @@ Chez Kopio, j’accompagne de façon personnalisée, avec une communication clai
   relatedBesoinLabel: "site vitrine d’indépendante",
   closing:
    "Vous avez pris le temps de construire votre expérience, de développer votre réseau et de partager votre vision sur LinkedIn. Votre site internet doit prolonger ce travail : une présentation professionnelle où vos futurs clients comprennent votre valeur, découvrent vos accompagnements et vous contactent facilement.",
-  ctaLabel: "Parlons de votre future vitrine",
+  ctaLabel: "En discuter avec Karelle",
   faqs: [
+   {
+    question: "Combien coûte la création d’un site internet pour coach ?",
+    answer:
+     "Trois formules : Découverte (gratuit, une page), Essentiel (29 € HT/mois, jusqu’à 5 pages avec réservation) et Visibilité (59 € HT/mois, avec blog et SAGEO approfondie). Pas de frais de mise en service. Le détail est sur [les tarifs](/tarifs).",
+   },
    {
     question: "Pourquoi un coach a-t-il besoin d’un site internet ?",
     answer:
@@ -363,11 +372,6 @@ Chez Kopio, j’accompagne de façon personnalisée, avec une communication clai
     question: "Un site internet peut-il apporter des clients à un coach ?",
     answer:
      "Un site peut aider à être trouvé sur Google, présenter les offres et faciliter les prises de contact. Les résultats dépendent de la visibilité du site, de la pertinence de l’offre et de la qualité du parcours proposé.",
-   },
-   {
-    question: "Combien coûte la création d’un site internet pour coach ?",
-    answer:
-     "Le prix dépend du nombre de pages, des fonctionnalités, de la personnalisation et du niveau d’accompagnement. Kopio propose plusieurs formules dont les prestations et les conditions sont détaillées sur [les tarifs](/tarifs).",
    },
    {
     question: "Combien de temps faut-il pour référencer un site de coach sur Google ?",
@@ -664,88 +668,121 @@ Chez Kopio, j’accompagne de façon personnalisée, avec une communication clai
   keyword: "site web pour thérapeute",
   metier: "thérapeute",
   metierPlural: "thérapeutes",
-  title: "Site web pour thérapeute | Cadre clair et crédible",
-  metaDescription: "Site web pour thérapeute : cadre clinique, éthique, prise de contact. Distinct d'une page sophrologie. Présence sobre et rassurante.",
-  updatedAt: "2026-10-09",
-  h1: "Une présence sobre pour votre cabinet",
-  h1Highlight: "présence sobre",
+  title: "Site web pour thérapeute : un cadre clair et rassurant | Kopio",
+  metaDescription: "Site web pour thérapeute : votre approche, le bon titre professionnel, un formulaire discret, les mentions obligatoires et la prise de rendez-vous, sans promesse de résultat.",
+  updatedAt: "2026-12-14",
+  h1: "Un site de thérapeute sobre et rassurant",
+  h1Highlight: "sobre et rassurant",
   factChips: [
    "Création de site",
    "Positionnement",
    "Visibilité"
   ],
-  tldr: "Un site pour thérapeute pose votre cadre (public, approches, limites), sans promesse de résultat ni ton commercial.",
-  intro: "Vous avez construit une pratique d'accompagnement au fil des séances et d'un cadre éthique précis. Mais lorsqu'une personne découvre votre nom après une recommandation ou sur un annuaire, que comprend-elle réellement de votre travail ?",
-  douleur: "Présence limitée à Doctolib, ou pages trop commerciales qui ne collent pas à votre éthique.",
-  whyTitle: "Pourquoi une thérapeute a besoin d'un site aligné avec son éthique",
-  whyHighlight: "éthique",
+  tldr: "Le site d’une thérapeute pose un cadre avant la première séance : pour qui vous recevez, votre approche, le déroulé, le tarif et la façon de vous joindre en toute discrétion. Il affiche votre titre exact et les mentions obligatoires, sans jamais promettre de résultat.",
+  intro: "Une personne qui cherche une thérapeute traverse souvent une période fragile. Elle a eu votre nom par une amie ou sur une plateforme, et elle ouvre votre site avant d’oser écrire. Comprend-elle, en quelques secondes, qui vous êtes et comment se passerait une première séance ?",
+  douleur: "Une pratique construite avec soin, mais une présence limitée à une fiche de plateforme, ou un site au ton trop commercial pour votre éthique.",
+  whyTitle: "Pourquoi le site d’une thérapeute doit d’abord poser un cadre",
+  whyHighlight: "poser un cadre",
   whyPoints: [
    {
-    t: "Le ton compte autant que le design",
-    d: "Rassurer sans promettre de miracle : un site de cabinet, pas une page de vente."
+    t: "Une démarche difficile",
+    d: "Écrire à une thérapeute demande du courage : le site lève les dernières hésitations."
    },
    {
-    t: "Cadre explicite",
-    d: "Public, modalités, approches, limites : la clarté crée la confiance."
+    t: "Un titre à afficher juste",
+    d: "Thérapeute, psychothérapeute, psychologue : ces mots n’ont pas le même cadre légal."
    },
    {
-    t: "Discrétion et sobriété",
-    d: "Formulaire simple, infos utiles, pas de gadgets."
+    t: "Des données sensibles",
+    d: "Ce qu’une personne confie sur sa santé mérite un formulaire sobre et protégé."
    },
    {
-    t: "Vous êtes déjà saturée",
-    d: "Pas de bricolage technique : vous validez, je livre et je maintiens."
+    t: "Un ton sans promesse",
+    d: "Rassurer sans garantir : la clarté du cadre inspire plus confiance qu’une promesse."
    }
   ],
   sections: [
    {
-    h2: "Doctolib remplace-t-il vraiment un site pour thérapeute ?",
-    body: "Doctolib aide à la prise de rendez-vous et à la visibilité locale. Il ne raconte pas votre pratique, vos limites ni le déroulé d'une première séance.\n\nUne personne hésitante lit souvent plusieurs profils avant d'écrire ; un site pose le cadre avec votre ton. Doctolib reste un canal. Le site est votre vitrine éthique, hors logique d'annuaire."
+    h2: "Que cherche une personne avant de contacter une thérapeute ?",
+    body: "Elle cherche cinq réponses : votre approche, le public que vous recevez, le déroulé d’une première séance, la durée et le tarif, puis la façon de vous joindre. Le site d’une thérapeute se construit autour de ces réponses, parce qu’une personne fragile renonce vite quand une information manque.\n\nEn pratique, je place l’essentiel dès l’accueil et je consacre une page à la première séance : comment elle commence, combien de temps elle dure, ce que la personne peut apporter ou non. Elle arrive à votre cabinet en sachant déjà à quoi s’attendre."
+   },
+   {
+    h2: "Quel titre professionnel afficher sur votre site ?",
+    body: "Le mot « thérapeute » seul n’est pas un titre réglementé. Le titre de psychothérapeute, lui, est encadré par l’article 52 de la loi du 9 août 2004 : il suppose une formation définie et une inscription au répertoire RPPS, selon l’[Agence régionale de santé](https://www.nouvelle-aquitaine.ars.sante.fr/psychologues-psychotherapeutes-et-osteopathes-en-nouvelle-aquitaine). Le titre de psychologue est lui aussi protégé.\n\nSur votre site, j’utilise l’intitulé exact qui correspond à votre parcours : par exemple « thérapeute en thérapie brève » ou « praticienne en hypnose ». Vos formations sont citées avec leur organisme et leur année. Cette précision protège votre activité et rassure la personne qui compare plusieurs praticiennes."
    },
    {
     h2: "Comment parler de votre pratique sans promettre de résultats ?",
-    body: "Le marketing agressif casse la confiance dans les métiers d'accompagnement. J'écris autour du cadre : pour qui vous recevez, comment se déroule une séance, quelles approches vous utilisez, sans garantie de guérison.\n\nPour une thérapeute, je reste sur votre langage professionnel. La page sophrologue traite un autre intent ; la page naturopathe un troisième. Une URL = un métier."
+    body: "Une promesse de résultat abîme la confiance dans les métiers d’accompagnement, et elle peut vous exposer. Je rédige donc autour du cadre : les situations pour lesquelles vous recevez, votre méthode, le rythme des séances et vos limites.\n\nSi votre pratique ne relève pas du soin médical, le site le dit simplement : votre accompagnement complète un suivi médical, il ne le remplace pas. Vous validez chaque phrase sensible avant la mise en ligne. Le ton reste le vôtre, celui que vous assumez face à vos patientes."
    },
    {
-    h2: "Un site peut-il rester discret et conforme à votre éthique ?",
-    body: "Oui, et c'est souvent la condition pour que vous vous sentiez à l'aise de le partager. Je pars de votre brief : ton, limites, mentions, absence de promesses.\n\nPas de formulations vendeuses. Vous validez chaque phrase sensible avant mise en ligne. Le site reflète votre cabinet."
+    h2: "Un formulaire de contact qui respecte la confidentialité",
+    body: "Les données de santé ont un niveau de sensibilité particulier, rappelle la [CNIL](https://www.cnil.fr/en/cnil-direct/question/donnees-sur-votre-sante-des-donnees-sensibles). Un formulaire de thérapeute demande donc le strict nécessaire : nom, moyen de contact, disponibilités. Le motif de la demande reste facultatif, parce que la personne préfère souvent en parler de vive voix.\n\nJe place à côté du formulaire une phrase claire sur l’usage des informations : qui les lit, combien de temps elles sont gardées. Une personne qui hésite à écrire est rassurée de savoir que son message reste entre vous."
    },
    {
-    h2: "Comment articuler site, Doctolib et Instagram ?",
-    body: "Instagram humanise ; Doctolib facilite le créneau ; le site explique la pratique en profondeur. Bio, fiche et signature renvoient vers la même URL de cadre.\n\nUne personne qui vous découvre sur Instagram lit le déroulé de séance sur le site avant de réserver. Vous réduisez les questions répétitives en message."
+    h2: "Les mentions qui rassurent et celles qui sont obligatoires",
+    body: "Certaines informations rassurent : tarif et durée d’une séance, conditions d’annulation, accès au cabinet, séances à distance. D’autres sont obligatoires. Toute professionnelle qui vend un service à des particuliers doit proposer un médiateur de la consommation et afficher ses coordonnées de manière visible sur son site, selon [service-public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F33338).\n\nJe regroupe ces éléments sur une page claire, reliée depuis chaque page. La personne trouve tout sans chercher, et votre site reste en règle."
    },
    {
-    h2: "Que se passe-t-il quand vous modifiez tarifs ou modalités ?",
-    body: "Les cabinets ajustent horaires, tarifs et formats plusieurs fois par an. Vous m'envoyez la modification ; je mets à jour sous 24 à 72 h.\n\nVous n'ouvrez pas un outil entre deux séances. Les formules Kopio sont sur la page tarifs ; ici, l'essentiel est une présence qui suit le rythme réel du cabinet."
+    h2: "Site, plateforme de rendez-vous et Instagram : qui fait quoi ?",
+    body: "Une plateforme de rendez-vous facilite la réservation d’un créneau. Instagram montre votre personnalité. Le site explique votre pratique en profondeur, ce que ni l’une ni l’autre ne font dans la durée.\n\nVotre fiche de plateforme, votre bio et votre signature d’email renvoient vers la même adresse. La personne lit le déroulé de la première séance sur votre site, puis réserve. Vous recevez moins de messages qui reposent les mêmes questions."
    }
   ],
   includedTitle: "Ce qui est inclus dans un site Kopio pour thérapeute",
   priceTitle: "Les formules pour une thérapeute",
+  processTitle: "Comment je construis votre site de thérapeute",
+  processSteps: [
+   {
+    title: "Un échange de 30 minutes",
+    body: "Vous me parlez de votre approche, de votre parcours et des limites que vous posez."
+   },
+   {
+    title: "Le cadre et les mots",
+    body: "Titre exact, première séance, tarifs, mentions : je vous propose la structure avant d’écrire."
+   },
+   {
+    title: "Une relecture phrase par phrase",
+    body: "Vous validez chaque formulation sensible avant la mise en ligne."
+   },
+   {
+    title: "Le suivi du cabinet",
+    body: "Nouveau tarif, nouveaux horaires : vous m’écrivez et je mets à jour sous 24 à 72 h."
+   }
+  ],
+  serviceSchema: {
+   name: "Création de site web pour thérapeute",
+   serviceType: "Création de site web",
+   description: "Site web pour thérapeute : approche, première séance, titre professionnel exact, formulaire de contact discret, mentions obligatoires et prise de rendez-vous.",
+   omitPrice: true
+  },
   recommendedPlanId: "essentiel",
   relatedBesoinSlug: "site-avec-reservation-en-ligne",
   relatedBesoinLabel: "site avec réservation en ligne",
-  closing: "Si vous voulez un site aligné avec votre cadre thérapeutique, écrivez-moi : je pars de votre pratique et de votre parcours de contact.",
+  closing: "Si vous voulez un site aligné avec votre cadre thérapeutique, écrivez-moi : je pars de votre pratique et de la façon dont vos patientes vous contactent.",
   ctaLabel: "En discuter avec Karelle",
   faqs: [
    {
-    question: "Doctolib remplace-t-il un site ?",
-    answer: "Doctolib aide à la prise de rendez-vous. Un site explique votre pratique et vous différencie. Les deux se complètent lorsque le lien du site apparaît sur votre fiche."
-   },
-   {
-    question: "Le site peut-il rester discret et éthique ?",
-    answer: "Oui. J'évite le marketing agressif. Le brief part de votre cadre professionnel et du ton que vous assumerez devant vos patientes."
-   },
-   {
     question: "Combien coûte un site web pour thérapeute ?",
-    answer: "Trois formules : Découverte (gratuit, une page), Essentiel (29 € HT/mois, jusqu'à 5 pages, réservation, SEO de base) et Visibilité (59 € HT/mois, blog autonome, SAGEO approfondie). Le détail est sur la page tarifs."
+    answer: "Trois formules : Découverte (gratuit, une page), Essentiel (29 € HT/mois, jusqu’à 5 pages avec réservation) et Visibilité (59 € HT/mois, avec blog et SAGEO approfondie). Pour un cabinet, Essentiel couvre en général l’accueil, la première séance, les tarifs, le parcours et le contact."
    },
    {
-    question: "Pourrez-vous faire évoluer le site ensuite ?",
-    answer: "Oui. Vous m'envoyez la modification par email ; je mets à jour sous 24 à 72 h. Aucun outil à apprendre. Les évolutions plus larges se discutent avant de toucher à la structure."
+    question: "Une plateforme de rendez-vous suffit-elle sans site ?",
+    answer: "Elle facilite la réservation, mais elle ne raconte ni votre approche, ni le déroulé d’une première séance, ni vos limites. Le site et la plateforme se complètent quand le lien du site apparaît sur votre fiche."
+   },
+   {
+    question: "Puis-je écrire « psychothérapeute » sur mon site ?",
+    answer: "Seulement si vous remplissez les conditions de l’article 52 de la loi du 9 août 2004 et êtes inscrite au répertoire RPPS. Sinon, le site emploie l’intitulé exact de votre pratique, comme « thérapeute » ou le nom de votre méthode."
+   },
+   {
+    question: "Que demander dans le formulaire de contact ?",
+    answer: "Le strict nécessaire : nom, email ou téléphone, disponibilités. Le motif reste facultatif, parce qu’il touche souvent à la santé, une donnée sensible. Une phrase explique qui lit le message et combien de temps il est conservé."
+   },
+   {
+    question: "Faut-il indiquer un médiateur de la consommation ?",
+    answer: "Oui, dès que vous accompagnez des particuliers. Ses coordonnées doivent apparaître de manière visible sur votre site. Je les intègre dans la page des mentions et dans vos conditions."
    }
   ],
   image: "/image/yoga.jpg",
-  imageAlt: "Présence en ligne sobre pour thérapeute"
+  imageAlt: "Site sobre et rassurant pour thérapeute"
  },
  {
   slug: "sophrologue",
@@ -1466,6 +1503,242 @@ Chez Kopio, j’accompagne de façon personnalisée, avec une communication clai
   ],
   image: "/image/independant.jpg",
   imageAlt: "Présence en ligne pour wedding planner"
+ },
+ {
+  slug: "coach-bilan-de-competences",
+  label: "Coach en bilan de compétences",
+  keyword: "site internet pour coach en bilan de compétences",
+  metier: "coach en bilan de compétences",
+  metierPlural: "coachs en bilan de compétences",
+  title: "Site internet pour coach en bilan de compétences | Kopio",
+  metaDescription: "Site internet pour coach en bilan de compétences : les 3 phases, le financement CPF, la confidentialité des résultats et la prise de rendez-vous, expliqués clairement.",
+  updatedAt: "2026-12-14",
+  h1: "Un site de coach en bilan de compétences qui rassure",
+  h1Highlight: "qui rassure",
+  factChips: [
+   "Création de site",
+   "Positionnement",
+   "Visibilité"
+  ],
+  tldr: "Le site d’une coach en bilan de compétences répond à quatre questions avant le premier entretien : avec qui, comment se déroulent les 24 heures, comment les financer et ce que deviennent les résultats. Quand ces réponses sont visibles, la personne réserve en confiance.",
+  intro: "Une personne qui envisage un bilan de compétences hésite souvent depuis des mois. Elle lit vos posts LinkedIn, puis ouvre votre site, parfois tard le soir, sans en parler à son employeur. Trouve-t-elle là, en quelques secondes, de quoi se sentir en sécurité ?",
+  douleur: "Un accompagnement rigoureux, mais un site qui ne dit ni comment se passent les 24 heures, ni comment les financer, ni ce que deviennent les résultats.",
+  whyTitle: "Pourquoi le site d’une coach en bilan de compétences doit d’abord rassurer",
+  whyHighlight: "rassurer",
+  whyPoints: [
+   {
+    t: "Une décision intime",
+    d: "Changer de métier engage la personne entière : elle choisit d’abord quelqu’un en qui elle a confiance."
+   },
+   {
+    t: "Un financement à comprendre",
+    d: "CPF, employeur, autofinancement : la personne veut savoir ce qu’elle paiera avant d’écrire."
+   },
+   {
+    t: "Des résultats confidentiels",
+    d: "Les résultats appartiennent à la personne. Le dire clairement lève une crainte fréquente vis-à-vis de l’employeur."
+   },
+   {
+    t: "Un cadre précis",
+    d: "24 heures au maximum, 3 phases, un document de synthèse : un cadre lisible inspire le sérieux."
+   }
+  ],
+  sections: [
+   {
+    h2: "Que cherche une personne avant de réserver un bilan de compétences ?",
+    body: "Elle cherche quatre réponses, dans cet ordre : avec qui elle va travailler, comment se déroule le bilan, combien il coûte une fois le financement déduit, et ce que deviennent ses résultats. Le site d’une coach en bilan de compétences se construit autour de ces quatre questions, parce que chacune bloque la réservation tant qu’elle reste sans réponse.\n\nEn pratique, je place ces réponses dès l’accueil, puis je les détaille sur une page dédiée : déroulé, financement, confidentialité. La personne arrive au premier entretien en connaissant déjà le cadre. Vous consacrez ce premier échange à sa situation, pas à la logistique."
+   },
+   {
+    h2: "Comment présenter les 3 phases du bilan sur votre site ?",
+    body: "Le bilan de compétences dure 24 heures au maximum et suit trois phases fixées par le Code du travail. Les nommer ne suffit pas : votre site traduit chaque phase en ce que la personne vit et en ce qu’elle obtient.\n\n### Phase préliminaire\n\nLa personne exprime sa demande et vous définissez ensemble le format. Sur le site : la durée de cette étape, le premier rendez-vous, ce qu’elle peut préparer.\n\n### Phase d’investigation\n\nC’est le cœur du bilan : valeurs, compétences, pistes de métiers, enquêtes terrain. Sur le site : vos outils, nommés simplement, et la place laissée à la réflexion entre les séances.\n\n### Phase de conclusion\n\nVous remettez un document de synthèse et un plan d’action. Sur le site : ce que contient ce document et à quoi il sert après le bilan.\n\nCette présentation par étapes répond aussi aux questions posées à Google et aux IA, comme « comment se passe un bilan de compétences ». Une réponse claire sur votre page a plus de chances d’être reprise."
+   },
+   {
+    h2: "Ce que votre page financement doit dire sur le CPF",
+    body: "Le financement est souvent la question qui retient la personne d’écrire. Votre page le traite avec des faits vérifiables, parce que des chiffres flous font douter du reste.\n\n- Le CPF finance un bilan de compétences jusqu’à 1 600 €, selon [service-public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F3087).\n- Une participation forfaitaire reste à la charge du salarié, sauf exceptions ; son montant est revu chaque 1er janvier.\n- Un financement CPF suppose que votre structure soit certifiée Qualiopi et votre bilan référencé sur Mon Compte Formation.\n- L’employeur, le plan de développement des compétences ou l’autofinancement restent possibles.\n\nSi vous êtes référencée, le site affiche le lien direct vers votre fiche. Si vous ne l’êtes pas, il présente vos tarifs et vos facilités de paiement sans détour. Dans les deux cas, je date l’information sur la page, parce que les règles de financement évoluent."
+   },
+   {
+    h2: "La confidentialité, un argument à écrire noir sur blanc",
+    body: "Les résultats du bilan appartiennent à la personne : ils ne peuvent pas être communiqués à un tiers sans son accord. Quand le bilan a lieu hors temps de travail, l’employeur n’a même pas à être informé. Ces deux faits, rappelés par service-public.fr, répondent à la crainte la plus silencieuse : « et si mon employeur l’apprenait ? ».\n\nSur votre site, je leur donne une place visible, avec vos propres engagements : où sont conservés les documents, qui les lit, combien de temps. Une personne rassurée sur ce point ose réserver le premier entretien."
+   },
+   {
+    h2: "Les mots que tapent les personnes qui cherchent un bilan",
+    body: "Une personne en questionnement n’écrit pas « accompagnement à la transition professionnelle ». Elle tape « bilan de compétences CPF », « bilan de compétences reconversion », « bilan de compétences en ligne » ou « bilan de compétences » suivi de sa ville. Votre site reprend ces mots exacts dans les titres et les premières phrases, parce que Google et les IA rapprochent une page des questions qui emploient le même vocabulaire.\n\nJe structure ensuite vos pages pour qu’elles répondent à ces recherches une par une : une page pour le bilan à distance, une section pour votre ville, une FAQ sur le financement. Une page précise est la meilleure candidate pour être trouvée puis citée."
+   }
+  ],
+  includedTitle: "Ce qui est inclus dans un site Kopio pour coach en bilan de compétences",
+  priceTitle: "Les formules pour une coach en bilan de compétences",
+  processTitle: "Comment je construis votre site de bilan de compétences",
+  processSteps: [
+   {
+    title: "Un échange de 30 minutes",
+    body: "Vous me décrivez votre déroulé, vos outils, vos bénéficiaires et votre situation vis-à-vis du CPF."
+   },
+   {
+    title: "La structure des pages",
+    body: "Accueil, déroulé en 3 phases, financement, confidentialité, contact : je vous montre le plan avant d’écrire."
+   },
+   {
+    title: "Les textes et la mise en ligne",
+    body: "Je rédige avec vos mots et les faits officiels datés, puis je mets en place la prise de rendez-vous."
+   },
+   {
+    title: "La mise à jour des règles",
+    body: "Quand le financement change, vous m’écrivez et je mets la page à jour sous 24 à 72 h."
+   }
+  ],
+  serviceSchema: {
+   name: "Création de site internet pour coach en bilan de compétences",
+   serviceType: "Création de site web",
+   description: "Site internet pour coach en bilan de compétences : déroulé en 3 phases, financement CPF, confidentialité des résultats, prise de rendez-vous, référencement Google et IA.",
+   omitPrice: true
+  },
+  recommendedPlanId: "essentiel",
+  relatedBesoinSlug: "site-avec-reservation-en-ligne",
+  relatedBesoinLabel: "site avec réservation en ligne",
+  closing: "Si vous voulez que votre site rassure autant que votre premier entretien, écrivez-moi : je vous montre la structure en 30 minutes.",
+  ctaLabel: "En discuter avec Karelle",
+  faqs: [
+   {
+    question: "Combien coûte un site pour coach en bilan de compétences ?",
+    answer: "Trois formules : Découverte (gratuit, une page), Essentiel (29 € HT/mois, jusqu’à 5 pages avec réservation) et Visibilité (59 € HT/mois, avec blog et SAGEO approfondie). Pour un bilan, Essentiel suffit en général : accueil, déroulé, financement, à propos et contact."
+   },
+   {
+    question: "Quelles pages prévoir sur le site d’une coach en bilan de compétences ?",
+    answer: "L’accueil, une page sur le déroulé en 3 phases, une page financement (CPF, employeur, autofinancement), une page sur vous et le contact avec prise de rendez-vous. La confidentialité des résultats trouve sa place sur la page déroulé ou dans la FAQ."
+   },
+   {
+    question: "Puis-je afficher le financement CPF si je ne suis pas certifiée Qualiopi ?",
+    answer: "Non. Le financement par le CPF passe par une offre référencée sur Mon Compte Formation, ce qui suppose la certification Qualiopi. Sans elle, le site présente clairement vos tarifs, le financement par l’employeur et vos facilités de paiement."
+   },
+   {
+    question: "Faut-il parler de confidentialité sur le site ?",
+    answer: "Oui. Les résultats du bilan appartiennent à la personne et ne peuvent pas être transmis sans son accord. Le dire sur le site répond à une crainte fréquente, surtout chez les salariés qui font leur bilan hors temps de travail."
+   },
+   {
+    question: "Le bilan à distance mérite-t-il une page à part ?",
+    answer: "Oui, si vous le proposez. Une page « bilan de compétences en ligne » répond à une recherche distincte de celle de votre ville et élargit votre zone au-delà de votre département."
+   }
+  ],
+  image: "/image/mockupsophie.png",
+  imageAlt: "Exemple de site Kopio pour une coach en bilan de compétences, affiché sur ordinateur"
+ },
+ {
+  slug: "coach-prise-de-parole",
+  label: "Coach en prise de parole",
+  keyword: "site internet pour coach en prise de parole",
+  metier: "coach en prise de parole",
+  metierPlural: "coachs en prise de parole",
+  title: "Site internet pour coach en prise de parole | Kopio",
+  metaDescription: "Site internet pour coach en prise de parole : vidéo de vous en situation, une page par format, une demande claire pour les entreprises et les mots de vos clientes.",
+  updatedAt: "2026-12-14",
+  h1: "Un site de coach en prise de parole qui inspire confiance",
+  h1Highlight: "inspire confiance",
+  factChips: [
+   "Création de site",
+   "Positionnement",
+   "Visibilité"
+  ],
+  tldr: "Le site d’une coach en prise de parole montre votre présence avant de la décrire : une courte vidéo de vous en situation, une page par format (coaching individuel, atelier, conférence) et une demande simple pour les entreprises. Deux lectrices différentes y trouvent chacune leur chemin.",
+  intro: "Vous aidez les autres à prendre la parole avec assurance. Votre site, lui, parle-t-il de vous avec la même clarté ? Une dirigeante qui prépare une conférence et une responsable formation qui cherche une intervenante ouvrent la même page, avec deux questions très différentes.",
+  douleur: "Une vraie présence face à un public, mais un site qui la décrit au lieu de la montrer, et qui répond à la même page aux particulières et aux entreprises.",
+  whyTitle: "Pourquoi le site d’une coach en prise de parole doit montrer avant d’expliquer",
+  whyHighlight: "montrer",
+  whyPoints: [
+   {
+    t: "Votre métier se voit",
+    d: "La voix, le regard, le rythme : une minute de vidéo en dit plus qu’une page de texte."
+   },
+   {
+    t: "Deux publics, deux chemins",
+    d: "La particulière cherche à être rassurée ; l’entreprise cherche un format, une durée, un devis."
+   },
+   {
+    t: "Des formats à distinguer",
+    d: "Coaching individuel, atelier d’équipe, conférence : chacun mérite sa propre page."
+   },
+   {
+    t: "Des preuves à rassembler",
+    d: "Interventions, médias, retours de participantes : le site les réunit au même endroit."
+   }
+  ],
+  sections: [
+   {
+    h2: "Qui lit le site d’une coach en prise de parole ?",
+    body: "Deux personnes très différentes. La première vient pour elle-même : une peur de parler en réunion, un pitch à préparer, une conférence qui approche. La seconde vient pour son entreprise : responsable formation, dirigeante ou RH, elle cherche une intervenante pour une équipe.\n\nLe site les sépare dès l’accueil, avec deux entrées claires, parce qu’un même texte ne peut pas rassurer l’une et renseigner l’autre. La particulière lit votre approche et des témoignages. L’entreprise trouve directement les formats, les durées et la façon de vous demander un devis."
+   },
+   {
+    h2: "Pourquoi une vidéo vaut mieux qu’une longue présentation",
+    body: "Dans votre métier, la preuve principale est votre présence. Une courte vidéo de vous en atelier ou sur scène, de 60 à 90 secondes, montre ce qu’aucun texte ne décrit : votre voix, votre rythme, votre façon de tenir un groupe.\n\nSur le site, je l’intègre sur l’accueil avec une image d’aperçu, pour qu’elle ne ralentisse pas l’affichage, et avec des sous-titres, pour qu’elle reste compréhensible sans le son. Une page sur vous complète la vidéo par votre parcours et vos interventions réelles, datées. Pas de liste de logos sans accord, pas de chiffres arrondis : ce que vous avez vraiment fait suffit."
+   },
+   {
+    h2: "Une page par format : individuel, atelier, conférence",
+    body: "Chaque format répond à une recherche différente, et chaque page reprend la même trame : pour qui, combien de temps, comment, ce que la personne ou l’équipe repart avec.\n\n### Le coaching individuel\n\nPour une dirigeante, une indépendante, une salariée qui doit présenter. Sur la page : le nombre de séances, le travail entre deux séances, la situation réelle préparée (réunion, entretien, pitch).\n\n### L’atelier d’équipe\n\nPour une entreprise qui veut faire progresser un groupe. Sur la page : le nombre de participants, la durée, le présentiel ou la distance, les exercices proposés.\n\n### La conférence ou l’intervention\n\nPour un événement, un séminaire, une école. Sur la page : vos thèmes, la durée, un extrait vidéo et les conditions de réservation.\n\nCette séparation aide aussi Google à comprendre que vous proposez trois services distincts, plutôt qu’un seul texte qui mélange tout."
+   },
+   {
+    h2: "Ce qu’une entreprise doit trouver avant de vous écrire",
+    body: "Une responsable formation compare plusieurs intervenantes et doit souvent justifier son choix en interne. Votre page entreprises lui donne ce dont elle a besoin pour défendre votre nom : objectifs de l’intervention, public visé, durée, modalités et formulaire de demande.\n\n- Le formulaire demande la date envisagée, le nombre de participants, le lieu et l’objectif : vous recevez une demande déjà précise.\n- Si l’entreprise veut un financement par son OPCO, la formation doit être réalisée par un organisme certifié Qualiopi, selon [France compétences](https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/). Le site dit clairement si c’est votre cas.\n- Un document de présentation à télécharger facilite la transmission à sa direction.\n\nEn pratique, une demande bien cadrée vous fait gagner un échange de mails, parfois deux."
+   },
+   {
+    h2: "Les mots de vos futures clientes",
+    body: "Vos clientes ne cherchent pas « développement de l’impact oratoire ». Elles tapent « peur de parler en public », « coaching prise de parole », « prendre la parole en réunion », « préparer un pitch » ou « media training ». Les entreprises écrivent plutôt « formation prise de parole en public ».\n\nVotre site reprend ces expressions dans les titres des pages correspondantes, parce que Google et les IA associent une page aux questions qui emploient les mêmes mots. Un article de blog qui répond à une vraie question, comme « comment gérer le trac avant une présentation », peut ensuite être repris dans une réponse d’IA, à condition d’être précis et signé par vous. Une réponse claire est la meilleure candidate."
+   }
+  ],
+  includedTitle: "Ce qui est inclus dans un site Kopio pour coach en prise de parole",
+  priceTitle: "Les formules pour une coach en prise de parole",
+  processTitle: "Comment je construis votre site de coach en prise de parole",
+  processSteps: [
+   {
+    title: "Un échange de 30 minutes",
+    body: "Vous me présentez vos formats, vos publics et les interventions dont vous êtes fière."
+   },
+   {
+    title: "Le choix de vos preuves",
+    body: "Nous sélectionnons ensemble l’extrait vidéo, les interventions et les témoignages réels à mettre en avant."
+   },
+   {
+    title: "Les pages par format",
+    body: "Coaching individuel, atelier, conférence, page entreprises : je rédige chaque page avec vos mots."
+   },
+   {
+    title: "La mise en ligne et le suivi",
+    body: "Nouvelle intervention, nouvelle vidéo : vous m’écrivez et je l’ajoute sous 24 à 72 h."
+   }
+  ],
+  serviceSchema: {
+   name: "Création de site internet pour coach en prise de parole",
+   serviceType: "Création de site web",
+   description: "Site internet pour coach en prise de parole : vidéo, pages par format (coaching individuel, atelier, conférence), page entreprises, référencement Google et IA.",
+   omitPrice: true
+  },
+  recommendedPlanId: "visibilite",
+  relatedBesoinSlug: "site-vitrine-independante",
+  relatedBesoinLabel: "site vitrine d’indépendante",
+  closing: "Si vous voulez un site qui donne envie de vous écouter avant même le premier échange, écrivez-moi.",
+  ctaLabel: "En discuter avec Karelle",
+  faqs: [
+   {
+    question: "Quelle formule choisir pour un site de coach en prise de parole ?",
+    answer: "Essentiel (29 € HT/mois) couvre jusqu’à 5 pages : accueil, coaching individuel, entreprises, à propos et contact. Visibilité (59 € HT/mois) ajoute un blog, utile pour répondre aux questions comme la gestion du trac. Découverte reste gratuite pour une seule page."
+   },
+   {
+    question: "Comment ajouter une vidéo sans ralentir le site ?",
+    answer: "La vidéo est chargée seulement quand la personne clique dessus, avec une image d’aperçu à la place. L’accueil s’affiche aussi vite qu’une page sans vidéo, et la vidéo reste disponible pour qui veut la voir."
+   },
+   {
+    question: "Faut-il séparer particulières et entreprises sur le site ?",
+    answer: "Oui. Elles ne cherchent pas la même chose : la particulière veut être rassurée sur votre approche, l’entreprise veut un format, une durée et un devis. Deux entrées dès l’accueil évitent à chacune de lire ce qui ne la concerne pas."
+   },
+   {
+    question: "Dois-je être certifiée Qualiopi pour travailler avec des entreprises ?",
+    answer: "Pas pour toutes. Une entreprise peut vous payer sur son propre budget. La certification Qualiopi devient nécessaire si elle veut faire financer la formation par son OPCO ou par des fonds publics. Le site l’indique clairement pour éviter les malentendus."
+   },
+   {
+    question: "Je n’ai pas encore de vidéo professionnelle, est-ce bloquant ?",
+    answer: "Non. Un extrait filmé lors d’un atelier ou d’une intervention, bien cadré et sous-titré, suffit pour commencer. Le site peut démarrer avec des témoignages écrits et accueillir la vidéo plus tard."
+   }
+  ],
+  image: "/image/mockupparole.png",
+  imageAlt: "Exemple de site Kopio pour une coach en prise de parole, affiché sur ordinateur"
  }
 ];
 

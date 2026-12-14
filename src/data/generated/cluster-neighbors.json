@@ -1,192 +1,192 @@
 {
-  "generatedAt": "2026-11-20T14:24:50.440Z",
+  "generatedAt": "2026-12-14T15:19:52.553Z",
   "threshold": 0.82,
   "cannibalPairs": [],
   "neighbors": {
     "/site-web-pour/coach": [
       {
-        "slug": "consultante",
-        "score": 0.212
+        "slug": "coach-prise-de-parole",
+        "score": 0.238
       },
       {
-        "slug": "sophrologue",
-        "score": 0.124
+        "slug": "coach-bilan-de-competences",
+        "score": 0.233
+      },
+      {
+        "slug": "consultante",
+        "score": 0.208
       },
       {
         "slug": "therapeute",
-        "score": 0.115
+        "score": 0.163
       },
       {
-        "slug": "naturopathe",
-        "score": 0.105
-      },
-      {
-        "slug": "praticienne-bien-etre",
-        "score": 0.094
+        "slug": "sophrologue",
+        "score": 0.14
       }
     ],
     "/site-web-pour/praticienne-bien-etre": [
       {
         "slug": "estheticienne",
-        "score": 0.186
-      },
-      {
-        "slug": "therapeute",
-        "score": 0.173
+        "score": 0.188
       },
       {
         "slug": "sophrologue",
-        "score": 0.139
+        "score": 0.141
       },
       {
         "slug": "creatrice",
-        "score": 0.136
+        "score": 0.137
+      },
+      {
+        "slug": "therapeute",
+        "score": 0.13
       },
       {
         "slug": "photographe",
-        "score": 0.12
+        "score": 0.123
       }
     ],
     "/site-web-pour/consultante": [
       {
         "slug": "assistante-virtuelle",
-        "score": 0.366
+        "score": 0.364
       },
       {
         "slug": "formatrice",
-        "score": 0.239
+        "score": 0.241
       },
       {
         "slug": "coach",
-        "score": 0.212
+        "score": 0.208
       },
       {
         "slug": "praticienne-bien-etre",
-        "score": 0.114
+        "score": 0.118
       },
       {
         "slug": "naturopathe",
-        "score": 0.114
+        "score": 0.115
       }
     ],
     "/site-web-pour/assistante-virtuelle": [
       {
         "slug": "consultante",
-        "score": 0.366
+        "score": 0.364
       },
       {
         "slug": "formatrice",
-        "score": 0.177
+        "score": 0.179
       },
       {
         "slug": "photographe",
-        "score": 0.089
+        "score": 0.092
       },
       {
         "slug": "praticienne-bien-etre",
-        "score": 0.087
+        "score": 0.089
       },
       {
-        "slug": "wedding-planner",
-        "score": 0.073
+        "slug": "coach",
+        "score": 0.077
       }
     ],
     "/site-web-pour/therapeute": [
       {
         "slug": "sophrologue",
-        "score": 0.383
+        "score": 0.233
       },
       {
         "slug": "naturopathe",
-        "score": 0.314
-      },
-      {
-        "slug": "praticienne-bien-etre",
-        "score": 0.173
-      },
-      {
-        "slug": "wedding-planner",
-        "score": 0.134
+        "score": 0.174
       },
       {
         "slug": "coach",
-        "score": 0.115
+        "score": 0.163
+      },
+      {
+        "slug": "coach-bilan-de-competences",
+        "score": 0.152
+      },
+      {
+        "slug": "coach-prise-de-parole",
+        "score": 0.141
       }
     ],
     "/site-web-pour/sophrologue": [
       {
-        "slug": "therapeute",
-        "score": 0.383
+        "slug": "naturopathe",
+        "score": 0.238
       },
       {
-        "slug": "naturopathe",
-        "score": 0.243
+        "slug": "therapeute",
+        "score": 0.233
       },
       {
         "slug": "praticienne-bien-etre",
-        "score": 0.139
+        "score": 0.141
       },
       {
         "slug": "coach",
-        "score": 0.124
+        "score": 0.14
       },
       {
         "slug": "formatrice",
-        "score": 0.104
+        "score": 0.105
       }
     ],
     "/site-web-pour/naturopathe": [
       {
-        "slug": "therapeute",
-        "score": 0.314
+        "slug": "sophrologue",
+        "score": 0.238
       },
       {
-        "slug": "sophrologue",
-        "score": 0.243
+        "slug": "therapeute",
+        "score": 0.174
       },
       {
         "slug": "consultante",
+        "score": 0.115
+      },
+      {
+        "slug": "coach-bilan-de-competences",
         "score": 0.114
       },
       {
         "slug": "wedding-planner",
-        "score": 0.108
-      },
-      {
-        "slug": "coach",
-        "score": 0.105
+        "score": 0.11
       }
     ],
     "/site-web-pour/formatrice": [
       {
         "slug": "consultante",
-        "score": 0.239
+        "score": 0.241
       },
       {
         "slug": "assistante-virtuelle",
-        "score": 0.177
+        "score": 0.179
       },
       {
         "slug": "photographe",
-        "score": 0.165
+        "score": 0.168
       },
       {
         "slug": "wedding-planner",
-        "score": 0.145
+        "score": 0.144
       },
       {
         "slug": "architecte-interieur",
-        "score": 0.137
+        "score": 0.138
       }
     ],
     "/site-web-pour/creatrice": [
       {
         "slug": "wedding-planner",
-        "score": 0.241
+        "score": 0.243
       },
       {
         "slug": "photographe",
-        "score": 0.16
+        "score": 0.161
       },
       {
         "slug": "architecte-interieur",
@@ -194,61 +194,61 @@
       },
       {
         "slug": "praticienne-bien-etre",
-        "score": 0.136
+        "score": 0.137
       },
       {
         "slug": "formatrice",
-        "score": 0.124
+        "score": 0.125
       }
     ],
     "/site-web-pour/estheticienne": [
       {
         "slug": "praticienne-bien-etre",
-        "score": 0.186
+        "score": 0.188
       },
       {
         "slug": "photographe",
-        "score": 0.161
+        "score": 0.164
       },
       {
         "slug": "creatrice",
         "score": 0.102
       },
       {
-        "slug": "naturopathe",
-        "score": 0.098
+        "slug": "consultante",
+        "score": 0.096
       },
       {
-        "slug": "wedding-planner",
-        "score": 0.094
+        "slug": "naturopathe",
+        "score": 0.096
       }
     ],
     "/site-web-pour/photographe": [
       {
         "slug": "architecte-interieur",
-        "score": 0.272
+        "score": 0.27
       },
       {
         "slug": "wedding-planner",
-        "score": 0.218
+        "score": 0.213
       },
       {
         "slug": "formatrice",
-        "score": 0.165
+        "score": 0.168
       },
       {
         "slug": "estheticienne",
-        "score": 0.161
+        "score": 0.164
       },
       {
         "slug": "creatrice",
-        "score": 0.16
+        "score": 0.161
       }
     ],
     "/site-web-pour/architecte-interieur": [
       {
         "slug": "photographe",
-        "score": 0.272
+        "score": 0.27
       },
       {
         "slug": "creatrice",
@@ -256,11 +256,11 @@
       },
       {
         "slug": "formatrice",
-        "score": 0.137
+        "score": 0.138
       },
       {
         "slug": "wedding-planner",
-        "score": 0.137
+        "score": 0.136
       },
       {
         "slug": "estheticienne",
@@ -270,37 +270,81 @@
     "/site-web-pour/wedding-planner": [
       {
         "slug": "creatrice",
-        "score": 0.241
+        "score": 0.243
       },
       {
         "slug": "photographe",
-        "score": 0.218
+        "score": 0.213
       },
       {
         "slug": "formatrice",
-        "score": 0.145
+        "score": 0.144
       },
       {
         "slug": "architecte-interieur",
-        "score": 0.137
+        "score": 0.136
+      },
+      {
+        "slug": "naturopathe",
+        "score": 0.11
+      }
+    ],
+    "/site-web-pour/coach-bilan-de-competences": [
+      {
+        "slug": "coach",
+        "score": 0.233
+      },
+      {
+        "slug": "coach-prise-de-parole",
+        "score": 0.157
       },
       {
         "slug": "therapeute",
-        "score": 0.134
+        "score": 0.152
+      },
+      {
+        "slug": "naturopathe",
+        "score": 0.114
+      },
+      {
+        "slug": "consultante",
+        "score": 0.087
+      }
+    ],
+    "/site-web-pour/coach-prise-de-parole": [
+      {
+        "slug": "coach",
+        "score": 0.238
+      },
+      {
+        "slug": "coach-bilan-de-competences",
+        "score": 0.157
+      },
+      {
+        "slug": "therapeute",
+        "score": 0.141
+      },
+      {
+        "slug": "praticienne-bien-etre",
+        "score": 0.091
+      },
+      {
+        "slug": "sophrologue",
+        "score": 0.088
       }
     ],
     "/besoin/creer-son-site-sans-competences-techniques": [
       {
         "slug": "site-web-femme-qui-se-lance",
-        "score": 0.299
+        "score": 0.309
       },
       {
         "slug": "site-web-maman-freelance",
-        "score": 0.268
+        "score": 0.274
       },
       {
         "slug": "refonte-site-internet-entrepreneure",
-        "score": 0.165
+        "score": 0.164
       },
       {
         "slug": "site-vitrine-independante",
@@ -308,13 +352,13 @@
       },
       {
         "slug": "site-avec-reservation-en-ligne",
-        "score": 0.117
+        "score": 0.107
       }
     ],
     "/besoin/site-vitrine-independante": [
       {
         "slug": "site-web-femme-qui-se-lance",
-        "score": 0.231
+        "score": 0.237
       },
       {
         "slug": "creer-son-site-sans-competences-techniques",
@@ -322,7 +366,7 @@
       },
       {
         "slug": "site-avec-reservation-en-ligne",
-        "score": 0.155
+        "score": 0.153
       },
       {
         "slug": "refonte-site-internet-entrepreneure",
@@ -330,17 +374,17 @@
       },
       {
         "slug": "site-web-maman-freelance",
-        "score": 0.127
+        "score": 0.102
       }
     ],
     "/besoin/site-avec-reservation-en-ligne": [
       {
         "slug": "refonte-site-internet-entrepreneure",
-        "score": 0.162
+        "score": 0.155
       },
       {
         "slug": "site-vitrine-independante",
-        "score": 0.155
+        "score": 0.153
       },
       {
         "slug": "boutique-en-ligne-petite-entreprise",
@@ -348,11 +392,11 @@
       },
       {
         "slug": "creer-son-site-sans-competences-techniques",
-        "score": 0.117
+        "score": 0.107
       },
       {
         "slug": "site-web-femme-qui-se-lance",
-        "score": 0.104
+        "score": 0.096
       }
     ],
     "/besoin/boutique-en-ligne-petite-entreprise": [
@@ -362,33 +406,33 @@
       },
       {
         "slug": "site-vitrine-independante",
-        "score": 0.091
-      },
-      {
-        "slug": "creer-son-site-sans-competences-techniques",
-        "score": 0.079
+        "score": 0.092
       },
       {
         "slug": "refonte-site-internet-entrepreneure",
-        "score": 0.076
+        "score": 0.079
       },
       {
-        "slug": "site-web-maman-freelance",
-        "score": 0.066
+        "slug": "creer-son-site-sans-competences-techniques",
+        "score": 0.078
+      },
+      {
+        "slug": "site-web-femme-qui-se-lance",
+        "score": 0.068
       }
     ],
     "/besoin/refonte-site-internet-entrepreneure": [
       {
         "slug": "creer-son-site-sans-competences-techniques",
-        "score": 0.165
+        "score": 0.164
       },
       {
         "slug": "site-avec-reservation-en-ligne",
-        "score": 0.162
+        "score": 0.155
       },
       {
         "slug": "site-web-femme-qui-se-lance",
-        "score": 0.141
+        "score": 0.142
       },
       {
         "slug": "site-vitrine-independante",
@@ -396,75 +440,75 @@
       },
       {
         "slug": "site-web-maman-freelance",
-        "score": 0.115
+        "score": 0.109
       }
     ],
     "/besoin/site-web-femme-qui-se-lance": [
       {
         "slug": "creer-son-site-sans-competences-techniques",
-        "score": 0.299
+        "score": 0.309
       },
       {
         "slug": "site-vitrine-independante",
-        "score": 0.231
+        "score": 0.237
       },
       {
         "slug": "site-web-maman-freelance",
-        "score": 0.171
+        "score": 0.174
       },
       {
         "slug": "refonte-site-internet-entrepreneure",
-        "score": 0.141
+        "score": 0.142
       },
       {
         "slug": "site-avec-reservation-en-ligne",
-        "score": 0.104
+        "score": 0.096
       }
     ],
     "/besoin/site-web-maman-freelance": [
       {
         "slug": "creer-son-site-sans-competences-techniques",
-        "score": 0.268
+        "score": 0.274
       },
       {
         "slug": "site-web-femme-qui-se-lance",
-        "score": 0.171
-      },
-      {
-        "slug": "site-vitrine-independante",
-        "score": 0.127
+        "score": 0.174
       },
       {
         "slug": "refonte-site-internet-entrepreneure",
-        "score": 0.115
+        "score": 0.109
+      },
+      {
+        "slug": "site-vitrine-independante",
+        "score": 0.102
       },
       {
         "slug": "site-avec-reservation-en-ligne",
-        "score": 0.101
+        "score": 0.087
       }
     ],
     "/comparatif/kopio-vs-wix": [
       {
         "slug": "combien-coute-site-internet-entrepreneure-2026",
-        "score": 0.396
+        "score": 0.404
       },
       {
         "slug": "kopio-vs-agence-web",
-        "score": 0.239
+        "score": 0.245
       },
       {
         "slug": "linkedin-ou-site-web",
-        "score": 0.088
+        "score": 0.087
       }
     ],
     "/comparatif/kopio-vs-agence-web": [
       {
         "slug": "combien-coute-site-internet-entrepreneure-2026",
-        "score": 0.441
+        "score": 0.451
       },
       {
         "slug": "kopio-vs-wix",
-        "score": 0.239
+        "score": 0.245
       },
       {
         "slug": "linkedin-ou-site-web",
@@ -474,35 +518,57 @@
     "/comparatif/combien-coute-site-internet-entrepreneure-2026": [
       {
         "slug": "kopio-vs-agence-web",
-        "score": 0.441
+        "score": 0.451
       },
       {
         "slug": "kopio-vs-wix",
-        "score": 0.396
+        "score": 0.404
       },
       {
         "slug": "linkedin-ou-site-web",
-        "score": 0.073
+        "score": 0.069
       }
     ],
     "/comparatif/linkedin-ou-site-web": [
       {
         "slug": "kopio-vs-wix",
-        "score": 0.088
+        "score": 0.087
       },
       {
         "slug": "combien-coute-site-internet-entrepreneure-2026",
-        "score": 0.073
+        "score": 0.069
       },
       {
         "slug": "kopio-vs-agence-web",
         "score": 0.057
       }
     ],
+    "/blog/bilan-de-competences-cpf-page-financement-2027": [
+      {
+        "slug": "combien-coute-site-vitrine-2026",
+        "score": 0.064
+      },
+      {
+        "slug": "combien-coute-site-web-coach-france-2026",
+        "score": 0.063
+      },
+      {
+        "slug": "optimiser-seo-google-ia-debutant",
+        "score": 0.052
+      },
+      {
+        "slug": "obtenir-avis-clients-coach",
+        "score": 0.05
+      },
+      {
+        "slug": "reconversion-professionnelle-site-web-2026",
+        "score": 0.049
+      }
+    ],
     "/blog/obtenir-avis-clients-coach": [
       {
         "slug": "consultante-geo-coach-wordpress-chatgpt",
-        "score": 0.208
+        "score": 0.215
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
@@ -510,213 +576,213 @@
       },
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.076
+        "score": 0.073
       },
       {
         "slug": "creer-son-site-maman-entrepreneuse",
-        "score": 0.067
+        "score": 0.069
       },
       {
-        "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.056
+        "slug": "abonnement-ou-paiement-unique-site-web",
+        "score": 0.053
       }
     ],
     "/blog/connaitre-sa-position-sur-chatgpt-2026": [
       {
         "slug": "comment-chatgpt-cherche-sur-le-web",
-        "score": 0.166
+        "score": 0.168
       },
       {
         "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.155
+        "score": 0.144
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.091
+        "score": 0.092
       },
       {
         "slug": "consultante-geo-coach-wordpress-chatgpt",
-        "score": 0.059
+        "score": 0.057
       },
       {
         "slug": "combien-coute-site-vitrine-2026",
-        "score": 0.045
+        "score": 0.044
       }
     ],
     "/blog/consultante-geo-coach-wordpress-chatgpt": [
       {
         "slug": "obtenir-avis-clients-coach",
-        "score": 0.208
+        "score": 0.215
       },
       {
         "slug": "comment-chatgpt-cherche-sur-le-web",
-        "score": 0.193
+        "score": 0.186
       },
       {
         "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.12
+        "score": 0.106
       },
       {
         "slug": "abonnement-ou-paiement-unique-site-web",
-        "score": 0.117
+        "score": 0.103
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.089
+        "score": 0.092
       }
     ],
     "/blog/ia-ne-reference-pas-votre-site-toute-seule": [
       {
         "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.182
-      },
-      {
-        "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.131
+        "score": 0.148
       },
       {
         "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.13
-      },
-      {
-        "slug": "comment-chatgpt-cherche-sur-le-web",
         "score": 0.128
       },
       {
-        "slug": "indexation-google-bloquee-rejets-crawl",
-        "score": 0.092
+        "slug": "optimiser-seo-google-ia-debutant",
+        "score": 0.126
+      },
+      {
+        "slug": "comment-chatgpt-cherche-sur-le-web",
+        "score": 0.114
+      },
+      {
+        "slug": "ia-creation-site-web-pieges",
+        "score": 0.095
       }
     ],
     "/blog/comment-chatgpt-cherche-sur-le-web": [
       {
         "slug": "consultante-geo-coach-wordpress-chatgpt",
-        "score": 0.193
-      },
-      {
-        "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.173
+        "score": 0.186
       },
       {
         "slug": "connaitre-sa-position-sur-chatgpt-2026",
-        "score": 0.166
+        "score": 0.168
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.155
+        "score": 0.156
+      },
+      {
+        "slug": "sageo-seo-geo-visibilite-2026",
+        "score": 0.152
       },
       {
         "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.128
+        "score": 0.114
       }
     ],
     "/blog/sageo-seo-geo-visibilite-2026": [
       {
-        "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.182
+        "slug": "search-console-apercus-ia-citations-2026",
+        "score": 0.165
       },
       {
         "slug": "comment-chatgpt-cherche-sur-le-web",
-        "score": 0.173
+        "score": 0.152
       },
       {
-        "slug": "search-console-apercus-ia-citations-2026",
-        "score": 0.159
+        "slug": "ia-ne-reference-pas-votre-site-toute-seule",
+        "score": 0.148
       },
       {
         "slug": "connaitre-sa-position-sur-chatgpt-2026",
-        "score": 0.155
+        "score": 0.144
       },
       {
         "slug": "consultante-geo-coach-wordpress-chatgpt",
-        "score": 0.12
+        "score": 0.106
       }
     ],
     "/blog/search-console-apercus-ia-citations-2026": [
       {
         "slug": "indexation-google-bloquee-rejets-crawl",
-        "score": 0.169
+        "score": 0.167
       },
       {
         "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.159
+        "score": 0.165
       },
       {
         "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.146
+        "score": 0.141
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.095
+        "score": 0.09
       },
       {
         "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.088
+        "score": 0.086
       }
     ],
     "/blog/optimiser-seo-google-ia-debutant": [
       {
         "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.256
+        "score": 0.246
       },
       {
         "slug": "comment-chatgpt-cherche-sur-le-web",
-        "score": 0.155
+        "score": 0.156
       },
       {
         "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.131
+        "score": 0.126
       },
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.127
+        "score": 0.121
       },
       {
         "slug": "indexation-google-bloquee-rejets-crawl",
-        "score": 0.11
+        "score": 0.101
       }
     ],
     "/blog/page-non-indexee-google-guide-debutant": [
       {
         "slug": "indexation-google-bloquee-rejets-crawl",
-        "score": 0.408
+        "score": 0.404
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.256
+        "score": 0.246
       },
       {
         "slug": "search-console-apercus-ia-citations-2026",
-        "score": 0.146
+        "score": 0.141
       },
       {
         "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.13
+        "score": 0.128
       },
       {
         "slug": "ia-creation-site-web-pieges",
-        "score": 0.119
+        "score": 0.117
       }
     ],
     "/blog/indexation-google-bloquee-rejets-crawl": [
       {
         "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.408
+        "score": 0.404
       },
       {
         "slug": "search-console-apercus-ia-citations-2026",
-        "score": 0.169
+        "score": 0.167
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.11
+        "score": 0.101
       },
       {
         "slug": "ia-ne-reference-pas-votre-site-toute-seule",
-        "score": 0.092
+        "score": 0.09
       },
       {
-        "slug": "ia-creation-site-web-pieges",
-        "score": 0.065
+        "slug": "erreurs-a-eviter-site-independante",
+        "score": 0.064
       }
     ],
     "/blog/creer-son-site-maman-entrepreneuse": [
@@ -726,7 +792,7 @@
       },
       {
         "slug": "reconversion-professionnelle-site-web-2026",
-        "score": 0.107
+        "score": 0.111
       },
       {
         "slug": "combien-coute-site-vitrine-2026",
@@ -734,55 +800,55 @@
       },
       {
         "slug": "erreurs-a-eviter-site-independante",
-        "score": 0.098
+        "score": 0.1
       },
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.09
+        "score": 0.092
       }
     ],
     "/blog/reconversion-professionnelle-site-web-2026": [
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.124
+        "score": 0.113
       },
       {
         "slug": "creer-son-site-maman-entrepreneuse",
-        "score": 0.107
+        "score": 0.111
       },
       {
         "slug": "5-raisons-avoir-site-web-maintenant",
-        "score": 0.107
+        "score": 0.111
       },
       {
         "slug": "combien-coute-site-vitrine-2026",
-        "score": 0.102
+        "score": 0.105
       },
       {
-        "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.092
+        "slug": "erreurs-a-eviter-site-independante",
+        "score": 0.094
       }
     ],
     "/blog/combien-coute-site-web-coach-france-2026": [
       {
         "slug": "abonnement-ou-paiement-unique-site-web",
-        "score": 0.158
+        "score": 0.168
       },
       {
         "slug": "combien-coute-site-vitrine-2026",
-        "score": 0.157
+        "score": 0.149
       },
       {
         "slug": "optimiser-seo-google-ia-debutant",
-        "score": 0.127
+        "score": 0.121
+      },
+      {
+        "slug": "ia-creation-site-web-pieges",
+        "score": 0.114
       },
       {
         "slug": "reconversion-professionnelle-site-web-2026",
-        "score": 0.124
-      },
-      {
-        "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.118
+        "score": 0.113
       }
     ],
     "/blog/erreurs-a-eviter-site-independante": [
@@ -792,41 +858,41 @@
       },
       {
         "slug": "5-raisons-avoir-site-web-maintenant",
-        "score": 0.136
+        "score": 0.139
       },
       {
         "slug": "creer-son-site-maman-entrepreneuse",
-        "score": 0.098
-      },
-      {
-        "slug": "photos-de-marque-sans-budget-shooting",
-        "score": 0.089
+        "score": 0.1
       },
       {
         "slug": "reconversion-professionnelle-site-web-2026",
+        "score": 0.094
+      },
+      {
+        "slug": "photos-de-marque-sans-budget-shooting",
         "score": 0.089
       }
     ],
     "/blog/abonnement-ou-paiement-unique-site-web": [
       {
-        "slug": "combien-coute-site-vitrine-2026",
-        "score": 0.162
+        "slug": "combien-coute-site-web-coach-france-2026",
+        "score": 0.168
       },
       {
-        "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.158
+        "slug": "combien-coute-site-vitrine-2026",
+        "score": 0.16
       },
       {
         "slug": "consultante-geo-coach-wordpress-chatgpt",
-        "score": 0.117
+        "score": 0.103
       },
       {
         "slug": "comment-chatgpt-cherche-sur-le-web",
-        "score": 0.091
+        "score": 0.086
       },
       {
         "slug": "sageo-seo-geo-visibilite-2026",
-        "score": 0.083
+        "score": 0.078
       }
     ],
     "/blog/photos-de-marque-sans-budget-shooting": [
@@ -836,7 +902,7 @@
       },
       {
         "slug": "ia-creation-site-web-pieges",
-        "score": 0.125
+        "score": 0.126
       },
       {
         "slug": "5-raisons-avoir-site-web-maintenant",
@@ -848,25 +914,25 @@
       },
       {
         "slug": "combien-coute-site-vitrine-2026",
-        "score": 0.067
+        "score": 0.066
       }
     ],
     "/blog/combien-coute-site-vitrine-2026": [
       {
         "slug": "abonnement-ou-paiement-unique-site-web",
-        "score": 0.162
+        "score": 0.16
       },
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.157
+        "score": 0.149
       },
       {
         "slug": "ia-creation-site-web-pieges",
-        "score": 0.104
+        "score": 0.108
       },
       {
         "slug": "reconversion-professionnelle-site-web-2026",
-        "score": 0.102
+        "score": 0.105
       },
       {
         "slug": "creer-son-site-maman-entrepreneuse",
@@ -876,29 +942,29 @@
     "/blog/5-raisons-avoir-site-web-maintenant": [
       {
         "slug": "ia-creation-site-web-pieges",
-        "score": 0.163
+        "score": 0.153
       },
       {
         "slug": "erreurs-a-eviter-site-independante",
-        "score": 0.136
-      },
-      {
-        "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.115
+        "score": 0.139
       },
       {
         "slug": "reconversion-professionnelle-site-web-2026",
-        "score": 0.107
+        "score": 0.111
       },
       {
         "slug": "photos-de-marque-sans-budget-shooting",
         "score": 0.101
+      },
+      {
+        "slug": "combien-coute-site-web-coach-france-2026",
+        "score": 0.095
       }
     ],
     "/blog/ia-creation-site-web-pieges": [
       {
         "slug": "5-raisons-avoir-site-web-maintenant",
-        "score": 0.163
+        "score": 0.153
       },
       {
         "slug": "erreurs-a-eviter-site-independante",
@@ -906,15 +972,15 @@
       },
       {
         "slug": "photos-de-marque-sans-budget-shooting",
-        "score": 0.125
+        "score": 0.126
       },
       {
         "slug": "page-non-indexee-google-guide-debutant",
-        "score": 0.119
+        "score": 0.117
       },
       {
         "slug": "combien-coute-site-web-coach-france-2026",
-        "score": 0.111
+        "score": 0.114
       }
     ]
   }

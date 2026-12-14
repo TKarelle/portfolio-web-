@@ -1,4 +1,6 @@
 export const FOUNDER_NAME = "Karelle";
+/** Nom complet (mentions légales, Schema Person, À propos) */
+export const FOUNDER_FULL_NAME = "Karelle Table";
 export const FOUNDER_PHOTO = "/image/pp.jpg";
 /** Rôle court (byline) — source de vérité partout */
 export const FOUNDER_ROLE = "Visibilité digitale";
@@ -29,7 +31,7 @@ export const CONTACT_EMAIL = "karelle.dev@gmail.com";
  * Pas de prix dans title/description (prix = /tarifs).
  */
 export const SITE_META_TITLE =
-  "Création de sites web SEO et GEO | Être trouvée, retenue et citée";
+  "Sites web pour coachs et thérapeutes, SEO et IA";
 export const SITE_META_DESCRIPTION =
   "Création de sites web optimisés pour Google, l’IA et vos prospects. SEO, GEO et visibilité digitale pour entrepreneuses, indépendantes et entreprises.";
 

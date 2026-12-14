@@ -13,7 +13,7 @@ export type TopicClusterId =
 
 /** Sous-clusters métier (proximité vectorielle éditoriale). */
 export const METIER_SUBCLUSTERS: readonly (readonly string[])[] = [
-  ["coach", "consultante", "formatrice", "assistante-virtuelle"],
+  ["coach", "coach-bilan-de-competences", "coach-prise-de-parole", "consultante", "formatrice", "assistante-virtuelle"],
   ["therapeute", "sophrologue", "naturopathe", "praticienne-bien-etre"],
   ["estheticienne", "photographe", "wedding-planner", "architecte-interieur"],
   ["creatrice"],
@@ -31,13 +31,14 @@ export const BESOIN_SUBCLUSTERS: readonly (readonly string[])[] = [
   ["refonte-site-internet-entrepreneure"],
 ] as const;
 
-/** Footer : max 6 métiers à fort intent commercial (pas les 13). */
+/** Footer : max 7 métiers à fort intent commercial (pas les 13). */
 export const FOOTER_METIER_SLUGS = [
   "coach",
+  "coach-bilan-de-competences",
+  "coach-prise-de-parole",
   "therapeute",
   "sophrologue",
   "consultante",
-  "assistante-virtuelle",
   "praticienne-bien-etre",
 ] as const;
 
